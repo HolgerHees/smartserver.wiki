@@ -6,7 +6,7 @@ It was always annoying to check 20 different log files to verify if everything i
 
 The central logging setup is a way to solve all of that problems. 
 
-1. [fluentd](https://www.fluentd.org/) is collecting all log messages and convert it to a generic format. For every deployed service I wrote a config to explain fluentd where and how to read this log messages. At the end fluentd is storing it inside [elasticsearch](https://www.elastic.co/)
+1. [fluentd](https://www.fluentd.org/) is collecting all log messages and convert it to a generic format. For every deployed service I wrote a config to explain fluentd where and how to read this log messages. At the end fluentd is storing it inside [elasticsearch](https://www.elastic.co/) to make it available in a central datastore.
 
 work in progress ...
 
