@@ -14,20 +14,25 @@ This documentation already helps me a lot to get an overview about my changes, b
 
 At some time a friend of me, who worked in this moment on some automation processes, told me something about [ansible](https://www.ansible.com/). He installed [vagrant](https://www.vagrantup.com/) and ansible on my laptop, checked out his example project and just called "vagrant up". Minutes later I had a virtual machine running with a lot of services installed by his example project. In this moment I realized that this was exactly I was looking for.
 
-I got four five benefits from it.
+I got four six benefits from it.
 
 1. I use ansible configurations (roles) as my documentation
 2. I can apply this configurations to any system in a automated way
 3. I can apply it to a staging system, running in a virtual machine, to test any changes before I apply them to my production system
 4. I can apply it to a running system, to check the configuration after a system update
 5. I can apply it to a fresh system installation, also if it is a different distribution.
+6. No need to make backups of my installed system anymore. I must only backup my user data.
+
+During the next weeks I translated my documentation file to individual ansible roles. At the beginning I was testing it only inside a virtual machine. But after I while, when I got the feeling that everything is working fine and stable enough, I tried it on my production system and after some minor fixes everything was working fine.
+
+From now on, I wrote every change I made on my system as a ansible role and I never changed my system directly again. Every additional installed software or upgraded software was now tested in a virtual machine before. This helps me to feel much more relaxed now!
+
+There was only one point left before I dusted myself off. To apply this configuration on new installed production system. I made this step 1 month ago (01.2020) with success when I was changing the system hard drive. I had two options. Either I change the disk uid's in grub and fstab or I take this as a chance to test everything. 
 
 
 
 
 
-
-After this file was getting longer and longer I was locking 
 
 
 
