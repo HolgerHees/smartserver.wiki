@@ -12,7 +12,19 @@ I installed a fresh system and documented every single line of change I made on 
 
 This documentation already helps me a lot to get an overview about my changes, but still I had to reapply them manually in the case I have to make a new installation or to restore my backup. I was looking for something easier.
 
-At some time a friend of me, who worked in this moment on some automation processes, told me something about [ansible](https://www.ansible.com/).
+At some time a friend of me, who worked in this moment on some automation processes, told me something about [ansible](https://www.ansible.com/). He installed [vagrant](https://www.vagrantup.com/) and ansible on my laptop, checked out his example project and just called "vagrant up". Minutes later I had a virtual machine running with a lot of services installed by his example project. In this moment I realized that this was exactly I was looking for.
+
+I got four five benefits from it.
+
+1. I use ansible configurations (roles) as my documentation
+2. I can apply this configurations to any system in a automated way
+3. I can apply it to a staging system, running in a virtual machine, to test any changes before I apply them to my production system
+4. I can apply it to a running system, to check the configuration after a system update
+5. I can apply it to a fresh system installation, also if it is a different distribution.
+
+
+
+
 
 
 After this file was getting longer and longer I was locking 
