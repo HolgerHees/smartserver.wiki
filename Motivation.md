@@ -36,6 +36,6 @@ There was only one point left before I dusted myself off. To apply this configur
 - Cloning my git repository and installing ansible, 3 minutes.
 - Starting ansible to apply my configuration ~25 minutes.
 
-So, after 54 minutes, I had a complete new installed and configured system and and certainty that I can always reapply it easily again.
+So, after 54 minutes, I had a complete new installed and configured system and the certainty that I can always reapply it easily again.
 
 After this successful experience I decided to make it more flexible, because in the meantime, my formally mentioned friend decided to use my ansible deployment setup too. This is also the reason why I ported everything to run on fedora instead of suse.
