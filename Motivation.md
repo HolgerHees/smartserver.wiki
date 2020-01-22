@@ -8,6 +8,14 @@ One time was a broken hard drive and my backup was 6 month old. The second one w
 
 However, in the first case, after I reinstalled the backup, I had to remember on all config changes during the last 6 month and that was really a lot. After the second situation where I had to do the same procedure again I decided against it.
 
+I installed a fresh system and documented every single line of change I made on this system in a text file. My hope was to make it easy to reapply these config changes on other installations. Every time I made a backup, I marked the position in my documentation file where I made the backup, to remember after a backup restore which config changes I had to reapply.
+
+This documentation already helps me a lot to get an overview about my changes, but still I had to reapply them manually in the case I have to make a new installation or to restore my backup. I was looking for something easier.
+
+At some time a friend of me, who worked in this moment on some automation processes, told me something about [ansible](https://www.ansible.com/).
+
+
+After this file was getting longer and longer I was locking 
 
 
 
