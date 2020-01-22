@@ -10,6 +10,13 @@ Ideas for upcoming pages
   - Clone and modify demo config
   - How vagrant and ansible works together (staging/production)
 - Concepts and file organization
+  - config folder
+  - config/shared.yml
+  - config/<yourconfig>/server.ini
+  - config/<yourconfig>/env.yml
+  - config/<yourconfig>/roles.yml
+  - config/<yourconfig>/vault folder and files
+  - config/<yourconfig>/roles folder
 - Custom features
   - How to add your own feature /device as an ansible role
   - How to add menu entry in the webui with your custom role
