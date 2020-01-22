@@ -25,3 +25,9 @@ work in progress ...
 ### Different Authentication methods like OpenID Connect, Form Base Auth or Basic Auth
 
 ### Main responsive WebUI which makes everything available in one place
+
+### Helper script
+
+- service check
+- netdata error check
+...
