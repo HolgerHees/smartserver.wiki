@@ -1,5 +1,5 @@
 ### VPN based private cloud between 2 identical smart servers
-This vpn is a connection between my server and a similar server from a friend. Each of us is providing backup space for the other one. This is used for an additional userdata backup, spatially separated and encrypted with my other project [cloudsync](https://github.com/HolgerHees/cloudsync). The first userdata "backup" of my raid setup.
+This vpn is a connection between my server and a similar server from a friend. Each of us is providing backup space for the other one. This is used for an additional userdata backup, spatially separated and encrypted with my other project [cloudsync](https://github.com/HolgerHees/cloudsync) (is also part of this deployment). The first userdata "backup" of my raid setup.
 
 ### Central logging with fluentd, elasticsearch, kibana and elastalert
 
