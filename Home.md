@@ -9,6 +9,9 @@ Ideas for upcoming pages
   - Recommended partition setup
   - Clone and modify demo config
   - How vagrant and ansible works together (staging/production)
+- Concepts and file organization
 - Custom features
   - How to add your own feature /device as an ansible role
   - How to add menu entry in the webui with your custom role
+
+If you miss a topic feel free to [write an issues](https://github.com/HolgerHees/smartserver/issues/new).
