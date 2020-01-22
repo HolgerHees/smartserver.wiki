@@ -29,12 +29,12 @@ From now on, I wrote every change I made on my system as a ansible role and I ne
 
 There was only one point left before I dusted myself off. To apply this configuration on new installed production system. I made this step 1 month ago (01.2020) with success when I was changing the system hard drive. I had two options. Either I change the disk uid's in grub and fstab or I take this as a chance to test everything. I chooses the second option.
 
-Changing the hardware took ~10 minutes.
-Installing a new system ~15 minutes.
-Apply base configuration (network, mount points) ~5 minutes again.
-Syncing my old data partition with rsync to the new hard drive took ~6 minutes again.
-Cloning my git repository and installing ansible, 3 minutes.
-Starting ansible to apply my configuration ~25 minutes.
+- Changing the hardware took ~10 minutes.
+- Installing a new system ~15 minutes.
+- Apply base configuration (network, mount points) ~5 minutes again.
+- Syncing my old data partition with rsync to the new hard drive took ~6 minutes again.
+- Cloning my git repository and installing ansible, 3 minutes.
+- Starting ansible to apply my configuration ~25 minutes.
 
 So, after 54 minutes, I had a complete new installed and configured system and and certainty that I can always reapply it easily again.
 
