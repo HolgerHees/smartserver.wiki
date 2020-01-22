@@ -8,6 +8,8 @@ The central logging setup is a way to solve all of that problems.
 
 1. [fluentd](https://www.fluentd.org/) is collecting all log messages and convert it to a generic format. For every deployed service I wrote a config to explain fluentd where and how to read this log messages. At the end fluentd is storing it inside [elasticsearch](https://www.elastic.co/)
 
+work in progress ...
+
 ### Servermonitoring with netdata
 
 ### Grafana and InfluxDB for visualisation
