@@ -26,30 +26,30 @@ The central logging setup is a way to solve all of that problems.
 
 4. [kibana](https://www.elastic.co/products/kibana) is used as the visualization part, to make it possible to check your logs in a comfortable way. You can also search for specific messages or export them.
 
-### Servermonitoring with netdata [^](#)
+### Servermonitoring with netdata
 For the server monitoring [netdata](https://www.netdata.cloud/) is used. It is a perfect fit for a server deployment like this. It runs more or less out of the box. Just minor configuration changes are needed. It measures more then 2000 metrics every second in a very lightweight way. It provides a very nice interface to visualize. It provides an build in alarm system. It stores selected data in influxdb to make it usable by other services. And it provides an API endpoint to read the alarm values to integrate it e.g. in the main webui or in openhab.
 
-### Grafana and InfluxDB for visualisation [^](#)
+### Grafana and InfluxDB for visualisation
 [grafana](https://grafana.com/) is use together with [influxdb](https://www.influxdata.com/products/influxdb-overview/) as a central chart/diagram service. Its visualizing values from netdata and all values from openhab in a beautiful way. Later this diagrams are integrated in openhab.
 
-### OpenHAB as a central smarthome broker [^](#)
+### OpenHAB as a central smarthome broker
 [openhab](https://www.openhab.org/) is used as the main system to provide everything which makes a smarthome smart. It provides hundreds of plugins(bindings) to connect nearly everything and makes it available to a very powerful rule system to control them. Additionally it provides several UI's like a webui, a tablet optimized web ui and a android and ios app. I provided some examples on my smarthome website [http://www.intranet-of-things.com/smarthome/infrastructure/control/phone/](http://www.intranet-of-things.com/smarthome/infrastructure/control/phone/)
 
-### Nextcloud for your content cloud [^](#)
+### Nextcloud for your content cloud
 For the place where you can store all your files and photos, including autoupload from your phone, [nextcloud](https://nextcloud.com/) is used. But for me, the much more important features are the newsreader and the password manager.
 
 The [newsreader](https://apps.nextcloud.com/apps/news) is fetching a lot of different rss feeds and makes them available for reading in a webui or on my phone and tablet. If I read an article it is marked as read and synchronized with all other devices where I can continue to read, like at home in the morning on my tablet and later in the train on my phone.
 
 The [password manager](https://apps.nextcloud.com/apps/keeweb) is based on encrypted keepass files and provides a web ui to maintain it. As the data are stored in a keepass file, you can also use a lot of apps to open and maintain it on your phone (including autofill on android)
 
-### Containerized environment [^](#)
+### Containerized environment
 A lot of services, currently apache, elasticsearch, grafana, influxdb, kibana, mariadb (mysql), mosquitto, redis and vsftp, are running as containers. 
 
 There are 2 main reasons for it. The first one is the much easier configuration and deployment. You must not take care about any distribution specific behavior. All container images are running unchanged on any linux distribution. The second reason is the security aspect. Specially for the ftp server which are needed by some outdoor cameras to upload their images.
 
 All container images are either direct images from official docker hub repositories or are created during the deployment where the Dockerfile is using an official image. Means there is no image used from any untrusted source.
 
-### Seamless DNS resolving between public VPN and private WLAN [^](#)
+### Seamless DNS resolving between public VPN and private WLAN
 After the security hole in nextcloud, I decided to close all public ports. The only way to reach the system from outside is through a vpn connection. 
 
 The typical way is then to route all traffic through this vpn and your dns server will resolve the server name to a private ip. The disadvance of that way is that it will slow down the normal traffic on your phone too.
@@ -60,24 +60,24 @@ If you are at home in your private wlan, the servername will be resolved by your
 
 With this way, you can use all apps (openhab, nextcloud, news reader, camera viewer, keepass etc.) from everywhere, regardless if you are at home or away. The only thing you have to do, if you are away, is clicking on a openvpn button before you use the app. In your private network at home they work without the need of pressing the vpn button first.
 
-### Different Authentication methods [^](#)
+### Different Authentication methods
 like OpenID Connect, Form Base Auth or Basic Auth
 
 work in progress...
 
-### Main responsive WebUI [^](#)
+### Main responsive WebUI
 which makes everything available in one place
 
 work in progress...
 
-### Helper script [^](#)
+### Helper script
 
 - service check
 - netdata error check
 
 work in progress...
 
-### Use case of everything [^](#)
+### Use case of everything
 To see how everything is used in a real scenario, check my web page
 
 [http://www.intranet-of-things.com/](http://www.intranet-of-things.com/)
