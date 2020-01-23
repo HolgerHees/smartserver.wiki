@@ -10,10 +10,10 @@
 - [Helper script](#Helper-script)
 - [Use case of everything](#Use-case-of-everything)
 
-### VPN based private cloud between 2 identical smart servers [^](#)
+### VPN based private cloud between 2 identical smart servers
 This vpn is a connection between my server and a similar server from a friend. Each of us is providing backup space for the other one. This is used for an additional userdata backup, spatially separated and encrypted with my other project [cloudsync](https://github.com/HolgerHees/cloudsync) (is also part of this deployment). The first userdata "backup" of my raid setup.
 
-### Central logging with fluentd, elasticsearch, kibana and elastalert [^](#)
+### Central logging with fluentd, elasticsearch, kibana and elastalert
 It was always annoying to check 20 different log files to verify if everything is running fine. Also the fact that you have to check everything manually and that you have to login to the server. Sometimes I was not aware that there is a different specific logfile for a service, so I just missed errors or warnings.
 
 The central logging setup is a way to solve all of that problems. 
