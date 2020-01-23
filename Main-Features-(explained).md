@@ -21,9 +21,14 @@ For the server monitoring [netdata](https://www.netdata.cloud/) is used. It is a
 [grafana](https://grafana.com/) is use together with [influxdb](https://www.influxdata.com/products/influxdb-overview/) as a central chart/diagram service. Its visualizing values from netdata and all values from openhab in a beautiful way. Later this diagrams are integrated in openhab.
 
 ### OpenHAB as a central smarthome broker
-[openhba](https://www.openhab.org/) is used as the main system to provide everything which makes a smarthome smart. It provides hundreds of plugins(bindings) to connect nearly everything and makes it available to a very powerful rule system to control them. Additionally it provides several UI's like a webui, a tablet optimized web ui and a android and ios app. I provided some examples on my smarthome website [http://www.intranet-of-things.com/smarthome/infrastructure/control/phone/](http://www.intranet-of-things.com/smarthome/infrastructure/control/phone/)
+[openhab](https://www.openhab.org/) is used as the main system to provide everything which makes a smarthome smart. It provides hundreds of plugins(bindings) to connect nearly everything and makes it available to a very powerful rule system to control them. Additionally it provides several UI's like a webui, a tablet optimized web ui and a android and ios app. I provided some examples on my smarthome website [http://www.intranet-of-things.com/smarthome/infrastructure/control/phone/](http://www.intranet-of-things.com/smarthome/infrastructure/control/phone/)
 
 ### Nextcloud for your content cloud
+For the place where you can store all your files and photos, including autoupload from your phone, [nextcloud](https://nextcloud.com/) is used. But for me, the much more important features are the [newsreader](https://apps.nextcloud.com/apps/news) and the [password manager](https://apps.nextcloud.com/apps/keeweb).
+
+The newsreader is fetching a lot of different rss feeds and makes them available for reading in a webui or on my phone and tablet. If I read an article it is marked as read and synchronized with all other devices where I can continue to read, like at home in the morning on my tablet and later in the train on my phone.
+
+The password manager is based on encrypted keepass files and provides a web ui to maintain it. As the data are stored in a keepass file, you can also use a lot of apps to open and maintain it on your phone (including autofill on android)
 
 ### Containerized environment
 
