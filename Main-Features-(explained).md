@@ -35,9 +35,11 @@ The [password manager](https://apps.nextcloud.com/apps/keeweb) is based on encry
 ### Seamless DNS resolving between public VPN and private WLAN
 Connect your mobile apps (openhab, nextcloud, news reader, camera viewer, keepass etc.) from everywhere, regardless if you are at home or away
 
-### Different Authentication methods like OpenID Connect, Form Base Auth or Basic Auth
+### Different Authentication methods
+like OpenID Connect, Form Base Auth or Basic Auth
 
-### Main responsive WebUI which makes everything available in one place
+### Main responsive WebUI
+which makes everything available in one place
 
 ### Helper script
 
