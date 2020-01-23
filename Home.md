@@ -12,11 +12,12 @@ Ideas for upcoming pages
   - config/shared.yml
   - config/<yourconfig>/server.ini
   - config/<yourconfig>/env.yml
-  - config/<yourconfig>/roles.yml
+  - config/<yourconfig>/roles.yml for optional or custom roles
   - config/<yourconfig>/vault folder and files
-  - config/<yourconfig>/roles folder
+  - config/<yourconfig>/roles folder for custom roles
+  - mandatory roles and why they are mandatory
 - Custom features
   - How to add your own feature /device as an ansible role
-  - How to add menu entry in the webui with your custom role
+  - How to add or remove menu entry in the webui
 
 If you miss a topic feel free to [write an issues](https://github.com/HolgerHees/smartserver/issues/new).
