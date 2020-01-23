@@ -77,7 +77,7 @@ work in progress...
 
 work in progress...
 
-### Use case of everything
+### Use case of everything [^](#)
 To see how everything is used in a real scenario, check my web page
 
 [http://www.intranet-of-things.com/](http://www.intranet-of-things.com/)
