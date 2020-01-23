@@ -1,3 +1,15 @@
+[VPN based private cloud between 2 identical smart servers](#vpn-based-private-cloud-between-2-identical-smart-servers)
+[Central logging with fluentd, elasticsearch, kibana and elastalert](#central-logging-with-fluentd,-elasticsearch,-kibana-and-elastalert)
+[Servermonitoring with netdata](#servermonitoring-with-netdata)
+[Grafana and InfluxDB for visualisation](#grafana-and-influxdb-for-visualisation)
+[OpenHAB as a central smarthome broker](#openhab-as-a-central-smarthome-broker)
+[Nextcloud for your content cloud](#nextcloud-for-your-content-cloud)
+[Containerized environment](#containerized-environment)
+[Seamless DNS resolving between public VPN and private WLAN](#seamless-dns-resolving-between-public-vpn-and-private-wlan)
+[Different authentication methods](#different-authentication-methods)
+[Helper script](#Helper-script)
+[Use case of everything](#Use-case-of-everything)
+
 ### VPN based private cloud between 2 identical smart servers
 This vpn is a connection between my server and a similar server from a friend. Each of us is providing backup space for the other one. This is used for an additional userdata backup, spatially separated and encrypted with my other project [cloudsync](https://github.com/HolgerHees/cloudsync) (is also part of this deployment). The first userdata "backup" of my raid setup.
 
