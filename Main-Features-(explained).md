@@ -6,6 +6,7 @@
 - [Nextcloud for your content cloud](#nextcloud-for-your-content-cloud)
 - [Containerized environment](#containerized-environment)
 - [Seamless DNS resolving between public VPN and private WLAN](#seamless-dns-resolving-between-public-vpn-and-private-wlan)
+- [Main responsive WebUI](#main-responsive-webui)
 - [Different authentication methods](#different-authentication-methods)
 - [Helper script](#Helper-script)
 - [Use case of everything](#Use-case-of-everything)
@@ -60,13 +61,19 @@ If you are at home in your private wlan, the servername will be resolved by your
 
 With this way, you can use all apps (openhab, nextcloud, news reader, camera viewer, keepass etc.) from everywhere, regardless if you are at home or away. The only thing you have to do, if you are away, is clicking on a openvpn button before you use the app. In your private network at home they work without the need of pressing the vpn button first.
 
-### Different Authentication methods
-like OpenID Connect, Form Base Auth or Basic Auth
+### Main responsive WebUI
+
+![Desktop](img/desktop.jpg "Responsive desktop layout")
+![Phone 1](img/phone1.jpg "Responsive phone layout")
+![Phone 2](img/phone2.jpg "Responsive phone layout")
+
+which makes everything available in one place
 
 work in progress...
 
-### Main responsive WebUI
-which makes everything available in one place
+### Different Authentication methods
+The WebUI 
+like OpenID Connect, Form Base Auth or Basic Auth
 
 work in progress...
 
