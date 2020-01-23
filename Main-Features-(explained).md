@@ -31,18 +31,26 @@ The [newsreader](https://apps.nextcloud.com/apps/news) is fetching a lot of diff
 The [password manager](https://apps.nextcloud.com/apps/keeweb) is based on encrypted keepass files and provides a web ui to maintain it. As the data are stored in a keepass file, you can also use a lot of apps to open and maintain it on your phone (including autofill on android)
 
 ### Containerized environment
+work in progress...
 
 ### Seamless DNS resolving between public VPN and private WLAN
 Connect your mobile apps (openhab, nextcloud, news reader, camera viewer, keepass etc.) from everywhere, regardless if you are at home or away
 
+work in progress...
+
 ### Different Authentication methods
 like OpenID Connect, Form Base Auth or Basic Auth
 
+work in progress...
+
 ### Main responsive WebUI
 which makes everything available in one place
+
+work in progress...
 
 ### Helper script
 
 - service check
 - netdata error check
-...
+
+work in progress...
