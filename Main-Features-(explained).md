@@ -6,9 +6,13 @@ It was always annoying to check 20 different log files to verify if everything i
 
 The central logging setup is a way to solve all of that problems. 
 
-1. [fluentd](https://www.fluentd.org/) is collecting all log messages and convert it to a generic format. For every deployed service I wrote a config to explain fluentd where and how to read this log messages. At the end fluentd is storing it inside [elasticsearch](https://www.elastic.co/) to make it available in a central datastore.
+1. [fluentd](https://www.fluentd.org/) is collecting all log messages and convert it to a generic format. For every deployed service I wrote a config to explain fluentd where and how to read this log messages. At the end fluentd is storing it inside elasticsearch to make it available in a central datastore.
 
-work in progress ...
+2. [elasticsearch](https://www.elastic.co/products/elasticsearch) is used, as I mentioned, as a central datastore for all log messages. A cleanup job is deleting messages older then 14 days to limit the amount of used disk space. Additionally it provides a REST api which makes it possible to query your log files from any custom service like I do inside openhab.
+
+3. [elastalert](https://github.com/Yelp/elastalert) is used as a notification service. It is running as a cron job and is checking every minute for new log messages with the log level ERROR or WARN. If it finds some, it will send an alert email. Maybe later it will be replaced by the alerting system provided by the [opendistro elasticsearch](https://opendistro.github.io/for-elasticsearch/) distribution. Currently this alerting system is not able to send mails.
+
+4. [kibana](https://www.elastic.co/products/kibana) is used as the visualization part, to make it possible to check your logs in a comfortable way. You can also search for specific messages or export them.
 
 ### Servermonitoring with netdata
 
