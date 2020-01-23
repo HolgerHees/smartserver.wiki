@@ -63,7 +63,7 @@ With this way, you can use all apps (openhab, nextcloud, news reader, camera vie
 
 ### Main responsive WebUI
 
-Responsive desktop layout  |  Responsive phone layout  |  Responsive phone layout
+Responsive desktop layout  |  Mobile home              |  Mobile menu
 :-------------------------:|:-------------------------:|:-------------------------:
 ![Desktop](img/desktop_small.jpg "Responsive desktop layout") | ![Phone 1](img/phone1_small.jpg "Responsive phone layout") | ![Phone 2](img/phone2_small.jpg "Responsive phone layout")
 
