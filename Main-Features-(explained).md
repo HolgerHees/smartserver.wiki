@@ -54,3 +54,7 @@ work in progress...
 - netdata error check
 
 work in progress...
+
+to see how everything is used in a real scenario check my web page
+
+[http://www.intranet-of-things.com/](http://www.intranet-of-things.com/)
