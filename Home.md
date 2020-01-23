@@ -18,6 +18,6 @@ Ideas for upcoming pages
   - mandatory roles and why they are mandatory
 - Custom features
   - How to add your own feature /device as an ansible role
-  - How to add or remove menu entry in the webui
+  - How to add or remove a menu entry in the webui
 
 If you miss a topic feel free to [write an issues](https://github.com/HolgerHees/smartserver/issues/new).
