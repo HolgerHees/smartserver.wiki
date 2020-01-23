@@ -15,6 +15,7 @@ The central logging setup is a way to solve all of that problems.
 4. [kibana](https://www.elastic.co/products/kibana) is used as the visualization part, to make it possible to check your logs in a comfortable way. You can also search for specific messages or export them.
 
 ### Servermonitoring with netdata
+For the server monitoring [netdata](https://www.netdata.cloud/) is used. It is a perfect fit for a server deployment like this. It runs more or less out of the box. Just minor configuration changes are needed. It measures more then 2000 metrics every second in a very lightweight way. It provides a very nice interface to visualize. It provides an build in alarm system. It stores selected data in influxdb to make it usable by other services. And it provides an API endpoint to read the alarm values to integrate it e.g. in the main webui or in openhab.
 
 ### Grafana and InfluxDB for visualisation
 
