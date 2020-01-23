@@ -31,7 +31,11 @@ The [newsreader](https://apps.nextcloud.com/apps/news) is fetching a lot of diff
 The [password manager](https://apps.nextcloud.com/apps/keeweb) is based on encrypted keepass files and provides a web ui to maintain it. As the data are stored in a keepass file, you can also use a lot of apps to open and maintain it on your phone (including autofill on android)
 
 ### Containerized environment
-work in progress...
+A lot of services, currently apache, elasticsearch, grafana, influxdb, kibana, mariadb (mysql), mosquitto, redis and vsftp, are running as containers. 
+
+There are 2 main reasons for it. The first one is the much easier configuration and deployment. You must not take care about any distribution specific behavior. All container images are running unchanged on any linux distribution. The second reason is the security aspect. Specially for the ftp server which are needed by some outdoor cameras to upload their images.
+
+All container images are either direct images from official docker hub repositories or are created during the deployment where the Dockerfile is using an official image. Means there is no image used from any untrusted source.
 
 ### Seamless DNS resolving between public VPN and private WLAN
 Connect your mobile apps (openhab, nextcloud, news reader, camera viewer, keepass etc.) from everywhere, regardless if you are at home or away
