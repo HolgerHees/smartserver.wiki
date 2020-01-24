@@ -79,18 +79,18 @@ To login into the WebUI, you can choose between 3 different authentication metho
 
 1. OpenID Connect with e.g. google or any other OpenID connect provider
 2. A form based authentication based on apache form_sessions
-3. And for apps which does not support the first 2 variants, BasicAuth is included too.
+3. And for apps, which does not support the first 2 variants, BasicAuth is included too.
 
-In the demo deployment only form auth and basic auth is available. For the openid connect based variant you have to create an account and register your application as an allowed client yourself. The default authentication method is form auth. If you want to force basic auth, just prefix every the domain name with "ba." or any subdomain with "ba_".
+In the demo deployment, only form auth and basic auth is available. For the openid connect based variant you have to create an account and register your application as an allowed client yourself. The default authentication method is form auth. If you want to force basic auth, just prefix the domain name with "ba." or any subdomain with "ba_".
 
-If you configure openid connect propperly. Then this is the default authentication method. To force form auth, prefix every the domain name with "fa." or any subdomain with "fa_". Forcing basic auth works here in the same way too.
+If you configure openid connect propperly. Then this is the default authentication method. To force form auth, prefix the domain name with "fa." or any subdomain with "fa_". Forcing basic auth works here in the same way too.
 
 ### Helper script
+There are also some helper scripts to provide additional functionalities like
 
-- service check
-- netdata error check
-
-work in progress...
+- a service check script to verify that all needed services are running and no one died
+- a script to check netdata for any alert and inform openhab about it
+- the picture of the day image fetcher, from bing.com, for the webui
 
 ### Use case of everything
 To see how everything is used in a real scenario, check my web page
