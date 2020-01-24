@@ -1,4 +1,4 @@
-### How to start to create your own setup
+### How to start and create your own setup
 
 To start, copy the folder `./config/demo/` to `./config/myserver`. 
 

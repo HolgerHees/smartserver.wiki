@@ -4,7 +4,7 @@ Ideas for upcoming pages
 
 - [[Motivation]]
 - [[Main Features (explained)]]
-- [How to start to create your own setup](Setup)
+- [How to start and create your own setup](Setup)
   - [Recommended Hardware](http://www.intranet-of-things.com/smarthome/infrastructure/server/)
   - Recommended partition setup
   - [How vagrant and ansible works together (staging/production)](Usage-of-ansible)
