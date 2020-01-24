@@ -18,9 +18,9 @@ Ideas for upcoming pages
   - config/<yourconfig>/roles folder for custom roles
   - mandatory roles and why they are mandatory
 - Custom features
-  - [Usage of 'vault.sh'](Usage-of-vault-sh)
-  - [Apache and ssl certificates](Apache-and-ssl-certificates)
   - How to add your own feature /device as an ansible role
   - How to add or remove a menu entry in the webui
+  - [Usage of 'vault.sh'](Usage-of-vault-sh)
+  - [Apache and ssl certificates](Apache-and-ssl-certificates)
 
 If you miss a topic feel free to [write an issues](https://github.com/HolgerHees/smartserver/issues/new).
