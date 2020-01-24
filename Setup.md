@@ -1,1 +1,15 @@
-work in progress ...
+### How to start to create your own setup
+
+To start, copy the folder `./config/demo/` to `./config/myserver`. 
+
+In the file `./config/myserver/server.ini`, modify only the first word from `demo` to `myserver`.
+
+At the last mandatory step, modify the file `./config/myserver/env.yml`. Change the dns name and the ip addresses for your production and staging (virtual machine) environment. As an example you can use 192.168.0.50 for production and 192.168.1.50 for the staging system. This allows the skript to detect automatically if it is running on production or not.
+
+Now, run:
+
+```bash
+vagrant --config=myserver --os=suse up
+```
+
+All other config files, config options and directories inside this config folder are explained later.

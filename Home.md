@@ -7,7 +7,6 @@ Ideas for upcoming pages
 - [How to start to create your own setup](Setup)
   - [Recommended Hardware](http://www.intranet-of-things.com/smarthome/infrastructure/server/)
   - Recommended partition setup
-  - [Clone and modify demo config](Setup-clone-and-modify)
   - [How vagrant and ansible works together (staging/production)](Usage-of-ansible)
 - Concepts and file organization
   - config folder
