@@ -64,7 +64,7 @@ With this way, you can use all apps (openhab, nextcloud, news reader, camera vie
 ### Main responsive WebUI
 The WebUI is a web application where all services with an web interface are embedded.
 
-Each service which provides a web interface (like nextcloud, openhab, kibana and a lot more) are registering their self, as part of the deployment with a simple ansible task, to the apache web server to setup a proxy. This can be configured either as a subdomain or a path prefix. Additionally, each ansible role can register again, with a simple ansible task, a menu entry to the WebUI. This means, you can create your custom roles and register a subdomain or path prefix together with a menu entry to make it available in the WebUI.
+Each service which provides a web interface (like nextcloud, openhab, kibana and a lot more) are registering their self, as part of the deployment with a simple ansible task, to the apache web server to setup a proxy. This can be configured either as a subdomain or a path prefix. Additionally, each ansible role can register again, with a simple ansible task, a menu entry to the WebUI. This means, you can create your custom roles and register a subdomain or path prefix together with a menu entry to make it available in the WebUI. Each registered subdomain has also automatically all available authentication methods enabled.
 
 The WebUI is fully response. It works seamless on desktop, tablet and mobile phones. Just resize the browser window on your desktop to see how it works. The compressed downloaded data size is less then 30kb without the background image. It does not depend on any external framework like jquery. So it is fast on slow connections like on a mobile phone too. It is also fully internationalized. You can provide different language files to translate it in the language of your choice.
 
@@ -75,13 +75,15 @@ Responsive desktop layout  |  Responsive mobile layout
 Another tiny feature is the background image downloader. It is running as a cron job and is fetching the picture of the day from bing.com every night and provides it as your background image with a explaination title what you see. It is stored in 2 different resolutions. One for desktop and one for mobile. So every morning you are greeted with a new, beautiful impression.
 
 ### Different Authentication methods
-The WebUI is accessible with 3 different authentication methods.
+To login into the WebUI, you can choose between 3 different authentication methods.
 
-1. OpenID Connect like google
+1. OpenID Connect with e.g. google or any other OpenID connect provider
 2. A form based authentication based on apache form_sessions
-3. And for apps which does not support the first 2 variants BasicAuth is included too.
+3. And for apps which does not support the first 2 variants, BasicAuth is included too.
 
-work in progress...
+In the demo deployment only form auth and basic auth is available. For the openid connect based variant you have to create an account and register your application as an allowed client yourself. The default authentication method is form auth. If you want to force basic auth, just prefix every the domain name with "ba." or any subdomain with "ba_".
+
+If you configure openid connect propperly. Then this is the default authentication method. To force form auth, prefix every the domain name with "fa." or any subdomain with "fa_". Forcing basic auth works here in the same way too.
 
 ### Helper script
 
