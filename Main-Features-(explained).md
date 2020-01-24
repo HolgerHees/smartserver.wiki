@@ -68,11 +68,11 @@ Each service which provides a web interface (like nextcloud, openhab, kibana and
 
 The WebUI is fully response. It works seamless on desktop, tablet and mobile phones. Just resize the browser window on your desktop to see how it works. The compressed downloaded data size is less then 30kb without the background image. It does not depend on any external framework like jquery. So it is fast on slow connections like on a mobile phone too. It is also fully internationalized. You can provide different language files to translate it in the language of your choice.
 
-Another tiny feature is the background image downloader. It is running as a cron job and is fetching the picture of the day from bing.com every night and provides it as your background image with a explaination title what you see. It is stored in 2 different resolutions. One for desktop and one for mobile. So every morning you are greeted with a new, beautiful impression.
-
 Responsive desktop layout  |  Responsive mobile layout
 :-------------------------:|:-------------------------:
 ![Desktop](img/desktop_small.jpg "Responsive desktop layout") | ![Phone 1](img/phone_small.gif "Responsive phone layout")
+
+Another tiny feature is the background image downloader. It is running as a cron job and is fetching the picture of the day from bing.com every night and provides it as your background image with a explaination title what you see. It is stored in 2 different resolutions. One for desktop and one for mobile. So every morning you are greeted with a new, beautiful impression.
 
 ### Different Authentication methods
 The WebUI is accessible with 3 different authentication methods.
