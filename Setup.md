@@ -14,4 +14,6 @@ Now, run:
 vagrant --config=myserver --os=suse up
 ```
 
-All other config files, config options and directories inside this config folder are explained later.
+to start a deployment on a staging virtual machine running suse.
+
+How you deploy on your production system and a explanation about all config files and options inside your config folder can be found on following pages.
