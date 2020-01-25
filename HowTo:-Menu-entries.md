@@ -38,7 +38,7 @@ Translation file `templates/webui/myfeature.de.json` used by this menu entry
 
 ```
 
-you can also reference a already existing menu group or subgroup to add more entries
+You can also reference a already existing menu group or sub group to add more entries
 
 ```
 var mainGroup = mx.Menu.getMainGroup('myfeatures');
@@ -50,4 +50,11 @@ or
 ```
 var mainGroup = mx.Menu.getMainGroup('administration');
 var subGroup = mainGroup.getSubGroup('devices');
+```
+
+If you want to add pure html instead of an menu entry
+
+```
+var subGroup = mx.Menu.getMainGroup('automation').addSubGroup('test', 900, '{i18n_MySubGroup}');
+subGroup.addHtml(100, '<div><p>I'm pure html</p></div>', function(){ console.log('I\'m called when you click on my sub group entry') });
 ```
