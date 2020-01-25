@@ -4,7 +4,7 @@ If you register a subdomain, automatically all available authentication methods,
 
 For details about the authentication methods check the [main feature description](./Main-Features#different-authentication-methods)
 
-Ansible task definition
+### Ansible task definition
 
 ```
 - name: copy apache vhost
@@ -14,7 +14,9 @@ Ansible task definition
   import_tasks: roles/apache/tasks/add_vhost.yml
 ```
 
-Subdomain config file `mysubdomain.inc` which defines a document root to `{{htdocs_path}}mysubdomain/` and a proxy to an additional service running on `http://127.0.0.1:8080/` which is available behind the url path `/proxy`.
+### Subdomain config file `mysubdomain.inc` 
+
+which defines a document root to `{{htdocs_path}}mysubdomain/` and a proxy to an additional service running on `http://127.0.0.1:8080/` which is available behind the url path `/proxy`.
 
 ```
 DocumentRoot "{{htdocs_path}}mysubdomain/"
