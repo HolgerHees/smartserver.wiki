@@ -54,7 +54,7 @@ var mainGroup = mx.Menu.getMainGroup('administration');
 var subGroup = mainGroup.getSubGroup('devices');
 ```
 
-If you want to add pure html instead of an menu entry
+If you want to add pure html instead of an menu entry use
 
 ```
 var subGroup = mx.Menu.getMainGroup('automation').addSubGroup('test', 900, '{i18n_MySubGroup}');
