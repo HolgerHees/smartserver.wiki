@@ -8,10 +8,10 @@ The second one, which is a logical raid 1 with two physical hard disks, is used 
 
 The whole setup looks like
 
-disk    |  path       |  fs type    |  size       | info
-:------:|:-----------:|:-----------:|:-----------:|:-----------:
-SSD     | /boot/efi    | vfat       | 500MB       | EFI boot partition
-SSD     | /            | ext4       | 30GB        | system partition
-SSD     | /dataDisk    | ext4       | 200GB       | data partition (for e.g. ftp, htdocs, openhab, tmp, var and custom etc)
-SSD     | swap         | swap       | 8GB         | swap
-RAID1   | /dataRaid    | ext4       | 3TB         | user data (e.g. nextcloud, backups incl. rsync of /dataDisk) 
+disk   |  path      |  type    |  size      | info
+:------|:-----------|:---------|:-----------|:-----------
+SSD    | /boot/efi  | vfat     | 500MB      | EFI boot partition
+SSD    | /          | ext4     | 30GB       | system partition
+SSD    | /dataDisk  | ext4     | 200GB      | data partition (for e.g. ftp, htdocs, openhab, tmp, var and custom etc)
+SSD    | swap       | swap     | 8GB        | swap
+RAID1  | /dataRaid  | ext4     | 3TB        | user data (e.g. nextcloud, backups incl. rsync of /dataDisk) 
