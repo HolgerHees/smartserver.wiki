@@ -60,3 +60,5 @@ If you want to add pure html instead of an menu entry use
 var subGroup = mx.Menu.getMainGroup('automation').addSubGroup('test', 900, '{i18n_MySubGroup}');
 subGroup.addHtml(100, '<div><p>I'm pure html</p></div>', function(){ console.log('I\'m called when you click on my sub group entry') });
 ```
+
+For a good example check [proxy.js](https://github.com/HolgerHees/smartserver/blob/master/config/demo/roles/apache_proxy/templates/webui/proxy.js) from `apache_proxy` demo rule
