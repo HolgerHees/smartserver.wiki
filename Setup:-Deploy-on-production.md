@@ -1,4 +1,4 @@
-## Use ansible directly
+## Use ansible to deploy on your production system
 
 You can also use the contained ansible files directly.
 

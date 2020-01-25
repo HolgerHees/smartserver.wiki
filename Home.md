@@ -5,7 +5,7 @@
 - [How to start and create your own setup](Setup)
   - [Recommended Hardware](http://www.intranet-of-things.com/smarthome/infrastructure/server/)
   - [Recommended partition setup](wiki/Setup:-Partitions)
-  - [How vagrant and ansible works together (staging/production)](wiki/Setup:-Usage-of-ansible)
+  - [Deploy on production or how to use ansible](wiki/Setup:-Deploy-on-production)
 - Concepts and file organization
   - config folder
   - config/shared.yml
