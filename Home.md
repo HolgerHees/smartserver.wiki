@@ -7,7 +7,7 @@
   - [Recommended partition setup](./Setup:-Partitions)
   - [Deploy on production or how to use ansible](./Setup:-Deploy-on-production)
   - [Differences between staging and production](./Setup:-Differences-between-staging-and-production)
-- Concepts and file organization
+- [Concepts and file organization](Config)
   - config folder
   - config/shared.yml
   - config/<yourconfig>/server.ini

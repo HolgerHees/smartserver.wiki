@@ -24,4 +24,4 @@ vagrant --config=myserver --os=fedora up
 
 In this way, you can also test configuration changes or new installed components before they are applied to your production system later.
 
-How you [deploy on your production system](./Setup:-Deploy-on-production) and a explanation about all config files and options inside your config folder is described on separate topic pages.
+How you [deploy on your production system](./Setup:-Deploy-on-production) and a [explanation about all config files and options inside your config folder](Config) is described on separate topic pages.
