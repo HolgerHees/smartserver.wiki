@@ -1,8 +1,8 @@
 ## How to register a menu entry in the webui
 
-The structure of a menu entry is Group / Sub Group / Menu Entry & Menu Info
+The structure of a menu entry is Group / Sub Group / Menu Entry & Menu Info.
 
-![Menu Entry](img/menu_entry.jpeg "Menu Entry")
+![Menu Entry](img/menu_entry.jpg "Menu Entry")
 
 Ansible task definition
 
@@ -15,11 +15,12 @@ Ansible task definition
   import_tasks: roles/apache_webui/tasks/add_webui.yml
 ```
 
-Javascript `templates/webui/myfeature.js` to add a menu entry to an already existing sub group 
+Javascript `templates/webui/myfeature.js` to add a menu entry inside a new menu group and subgroup
 
 ```
-var subGroup = mx.Menu.getMainGroup('administration').getSubGroup('devices');
-subGroup.addUrl(100, 'url', '/myfeature/', '{i18n_MyFeatureTitle}', '{i18n_MyFeatureInfo}', false);
+var mainGroup = mx.Menu.addMainGroup('myfeatures', 1000, '{i18n_MyGroupTitle}');
+var subGroup = mainGroup.addSubGroup('myfeature1', 100, '{i18n_MySubGroupTitle}');
+subGroup.addUrl(100, 'url', '//myfeature.{host}/', '{i18n_MyFeatureTitle}', '{i18n_MyFeatureInfo}', false);
 
 ```
 
@@ -28,11 +29,25 @@ Translation file `templates/webui/myfeature.de.json` used by this menu entry
 ```
 {
   "administration_devices": {
-    "MyFeatureTitle": "My feature",
+    "MyGroupTitle": "My Group",
+    "MySubGroupTitle": "My SubGroup",
+    "MyFeatureTitle": "My Feature",
     "MyFeatureInfo": "This is my first feature"
   }
 }
 
 ```
 
-work in progress ...
+you can also reference a already existing menu group or subgroup to add more entries
+
+```
+var mainGroup = mx.Menu.getMainGroup('myfeatures');
+var subGroup = mainGroup.getSubGroup('myfeature1');
+```
+
+or
+
+```
+var mainGroup = mx.Menu.getMainGroup('administration');
+var subGroup = mainGroup.getSubGroup('devices');
+```
