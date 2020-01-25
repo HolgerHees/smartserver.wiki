@@ -28,9 +28,11 @@ Translation file `templates/webui/myfeature.de.json` used by this menu entry
 
 ```
 {
-  "administration_devices": {
+  "myfeatures": {
     "MyGroupTitle": "My Group",
-    "MySubGroupTitle": "My SubGroup",
+    "MySubGroupTitle": "My SubGroup"
+  }
+  "myfeatures_myfeature1": {
     "MyFeatureTitle": "My Feature",
     "MyFeatureInfo": "This is my first feature"
   }
