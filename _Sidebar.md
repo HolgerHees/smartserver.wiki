@@ -11,5 +11,5 @@
   * Custom ansible role
   * Register a menu entry
   * Register a subdomain
-  * [Usage of 'vault.sh'](./HowTo:-Usage-of-vault-sh)
+  * [Encrypted vault folder](./HowTo:-Usage-of-vault-sh)
   * [SSL & VPN Certificates](./HowTo:-Apache-and-ssl-certificates)
