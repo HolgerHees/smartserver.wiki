@@ -9,4 +9,4 @@
 * [Configuration](Config)
 * Custom features
   * [Usage of 'vault.sh'](Usage-of-vault-sh)
-  * [SSL certificates](Apache-and-ssl-certificates)
+  * [Certificates](Apache-and-ssl-certificates)
