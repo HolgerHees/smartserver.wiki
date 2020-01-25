@@ -16,7 +16,7 @@ For details about the authentication methods check the [main feature description
 
 ### Subdomain config file `mysubdomain.inc` 
 
-which defines a document root to `{{htdocs_path}}mysubdomain/` and a proxy to an additional service running on `http://127.0.0.1:8080/` which is available behind the url path `/proxy`.
+Which defines a document root to `{{htdocs_path}}mysubdomain/` and a proxy to an additional service running on `http://127.0.0.1:8080/` which is available behind the url path `/proxy`.
 
 ```
 DocumentRoot "{{htdocs_path}}mysubdomain/"
@@ -33,14 +33,16 @@ DocumentRoot "{{htdocs_path}}mysubdomain/"
 </Location>
 ```
 
-this configuration enables the following urls.
+### Available URLs
+
+This configuration enables the following urls.
 
 ```
 https://mysubdomain.<yourservername>/
 https://mysubdomain.<yourservername>/proxy/
 ```
 
-and to force other authentication methods
+To force other authentication methods
 
 ```
 https://fa_mysubdomain.<yourservername>/
