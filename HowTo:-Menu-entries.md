@@ -1,1 +1,3 @@
- 
+## How to register a menu entry in the webui
+
+work in progress ...

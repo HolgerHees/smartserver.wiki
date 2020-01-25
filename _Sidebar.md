@@ -9,7 +9,7 @@
 * [Configuration](Config)
 * Examples
   * [Custom ansible roles](./HowTo:-Ansible-roles)
-  * Register a menu entry
+  * [Register a menu entry](./HowTo:-Menu-entries)
   * Register a subdomain
   * [Encrypted vault folder](./HowTo:-Usage-of-vault-sh)
   * [SSL & VPN Certificates](./HowTo:-Certificates)
