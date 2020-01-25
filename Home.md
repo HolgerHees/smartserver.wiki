@@ -8,7 +8,6 @@ Ideas for upcoming pages
   - [Recommended Hardware](http://www.intranet-of-things.com/smarthome/infrastructure/server/)
   - Recommended partition setup
   - [How vagrant and ansible works together (staging/production)](wiki/Setup:-Usage-of-ansible)
-  - [How vagrant and ansible works together (staging/production)](wiki/Example:Page)
 - Concepts and file organization
   - config folder
   - config/shared.yml
