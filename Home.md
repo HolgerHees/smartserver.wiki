@@ -4,9 +4,9 @@
 - [[Main Features]]
 - [How to start and create your own setup](Setup)
   - [Recommended Hardware](http://www.intranet-of-things.com/smarthome/infrastructure/server/)
-  - [Recommended partition setup](wiki/Setup:-Partitions)
-  - [Deploy on production or how to use ansible](wiki/Setup:-Deploy-on-production)
-  - [Differences between staging and production](wiki/Setup:-Differences-between-staging-and-production)
+  - [Recommended partition setup](./Setup:-Partitions)
+  - [Deploy on production or how to use ansible](./Setup:-Deploy-on-production)
+  - [Differences between staging and production](./Setup:-Differences-between-staging-and-production)
 - Concepts and file organization
   - config folder
   - config/shared.yml
