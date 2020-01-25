@@ -12,4 +12,4 @@
   * Register a menu entry
   * Register a subdomain
   * [Usage of 'vault.sh'](./HowTo:-Usage-of-vault-sh)
-  * [Certificates](./HowTo:-Apache-and-ssl-certificates)
+  * [SSL & VPN Certificates](./HowTo:-Apache-and-ssl-certificates)

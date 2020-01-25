@@ -13,6 +13,6 @@
   - How to register a menu entry in the webui
   - How to register a subdomain
   - [Usage of 'vault.sh'](./HowTo:-Usage-of-vault-sh)
-  - [Certificates](./HowTo:-Certificates)
+  - [HTTPS & OpenVPN Certificates](./HowTo:-Certificates)
 
 If you miss a topic feel free to [write an issues](https://github.com/HolgerHees/smartserver/issues/new).
