@@ -1,9 +1,9 @@
-Welcome to the smartserver wiki!
+## Smartserver Documentation
 
 Ideas for upcoming pages
 
 - [[Motivation]]
-- [[Main Features (explained)]]
+- [[Main Features]]
 - [How to start and create your own setup](Setup)
   - [Recommended Hardware](http://www.intranet-of-things.com/smarthome/infrastructure/server/)
   - Recommended partition setup
