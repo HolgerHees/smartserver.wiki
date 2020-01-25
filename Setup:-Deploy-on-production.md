@@ -27,4 +27,4 @@ If you want to apply only some ansible roles, you can restrict them by using the
 ansible-playbook -i config/myserver/server.ini --tags "nextcloud" --ask-vault-pass server.yml
 ```
 
-The differences between the staging and the production setup are explained [here](Setup:-Differences-between-staging-and-production)
+The differences between the staging and the production setup are explained [here](../wiki/Setup:-Differences-between-staging-and-production)
