@@ -16,4 +16,4 @@ vagrant --config=myserver --os=suse up
 
 to start a deployment on a staging virtual machine running suse.
 
-How you [deploy on your production system](wiki/Setup:-Deploy-on-production) and a explanation about all config files and options inside your config folder is described on separate topic pages.
+How you [deploy on your production system](../wiki/Setup:-Deploy-on-production) and a explanation about all config files and options inside your config folder is described on separate topic pages.
