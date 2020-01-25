@@ -11,7 +11,7 @@
 - Examples & HowTo's
   - [How to add your own feature /device as an ansible role](./HowTo:-Ansible-roles)
   - [How to register a menu entry in the webui](./HowTo:-Menu-entries)
-  - [How to register a subdomain](./HowTo:-Subdomains)
+  - [How to register a subdomain](./HowTo:-Subdomains) (work in progress)
   - [How to encrypt the vault folder](./HowTo:-Usage-of-vault-sh)
   - [HTTPS/SSL & OpenVPN Certificates](./HowTo:-Certificates)
 
