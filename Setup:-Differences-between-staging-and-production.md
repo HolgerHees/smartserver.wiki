@@ -1,4 +1,4 @@
-## The staging system has the following differences compared with a production setup
+## The staging system has the following differences
 
 1. Backup is imported if available
 2. `apache_ssl` is generating a self signed certificate instead of using the one from the folder `./config/myserver/vault/letsencrypt`
