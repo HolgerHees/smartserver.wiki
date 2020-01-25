@@ -1,7 +1,5 @@
 ## Smartserver Documentation
 
-Ideas for upcoming pages
-
 - [[Motivation]]
 - [[Main Features]]
 - [How to start and create your own setup](Setup)
