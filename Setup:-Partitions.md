@@ -12,6 +12,6 @@ disk   |  path      |  type    |  size      | info
 :------|:-----------|:---------|:-----------|:-----------
 SSD    | /boot/efi  | vfat     | 500MB      | EFI boot partition
 SSD    | /          | ext4     | 30GB       | system partition
-SSD    | /dataDisk  | ext4     | 200GB      | data partition (for e.g. ftp, htdocs, openhab, tmp, var and custom etc)
+SSD    | /dataDisk  | ext4     | 200GB      | data partition (for e.g. ftp, htdocs, openhab, custom tmp, custom var and custom etc)
 SSD    | swap       | swap     | 8GB        | swap
 RAID1  | /dataRaid  | ext4     | 3TB        | user data (e.g. nextcloud, backups incl. rsync of /dataDisk) 
