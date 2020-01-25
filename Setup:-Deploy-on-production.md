@@ -1,8 +1,8 @@
 ## Use ansible to deploy on your production system
 
-The [initial described deployment](Setup) was a staging deployment which runs in a virtual machine. 
+The [initial described deployment](Setup) is a staging deployment which runs in a virtual machine. 
 
-If you want to apply it to your production system you have to do the following steps.
+If you want to apply it to your production system, you have to do the following steps.
 
 1. Configure your network with the same ip as defined in `./config/myserver/env.yml` for the key `production_ip`
 2. Mount the partitions from the [partition setup](../wiki/Setup:-Partitions). It is optional but recommended. If they not exists, `/dataDisk` and `/dataRaid` are created as normal folders.
@@ -13,9 +13,9 @@ If you want to apply it to your production system you have to do the following s
 ansible-playbook -i config/myserver/server.ini server.yml
 ```
 
-It will detect that you run on a production system and installs services from this setup if necessary.
+It will detect that it runs on a production system and installs services from this setup if necessary.
 
-If you use an encrypted vault folder you have to run:
+If you use an [encrypted vault folder](Usage-of-vault-sh), you have to run:
  
 ```bash
 ansible-playbook -i config/myserver/server.ini --ask-vault-pass server.yml
