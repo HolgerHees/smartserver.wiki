@@ -12,4 +12,4 @@
   * Register a menu entry
   * Register a subdomain
   * [Encrypted vault folder](./HowTo:-Usage-of-vault-sh)
-  * [SSL & VPN Certificates](./HowTo:-Apache-and-ssl-certificates)
+  * [SSL & VPN Certificates](./HowTo:-Certificates)
