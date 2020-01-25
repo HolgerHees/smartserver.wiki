@@ -4,7 +4,7 @@ The structure of a menu entry is Group / Sub Group / Menu Entry & Menu Info.
 
 ![Menu Entry](img/menu_entry.jpg "Menu Entry")
 
-Ansible task definition
+### Ansible task definition
 
 ```
 - name: register webui
@@ -15,7 +15,9 @@ Ansible task definition
   import_tasks: roles/apache_webui/tasks/add_webui.yml
 ```
 
-Javascript `templates/webui/myfeature.js` to add a menu entry inside a new menu group and subgroup
+### Javascript `templates/webui/myfeature.js` 
+
+To add a menu entry inside a new menu group and subgroup
 
 ```
 var mainGroup = mx.Menu.addMainGroup('myfeatures', 1000, '{i18n_MyGroupTitle}');
@@ -24,7 +26,9 @@ subGroup.addUrl(100, 'url', '//myfeature.{host}/', '{i18n_MyFeatureTitle}', '{i1
 
 ```
 
-Translation file `templates/webui/myfeature.de.json` used by this menu entry
+### Translation file `templates/webui/myfeature.de.json` 
+
+Used by this menu entry
 
 ```
 {
@@ -39,6 +43,8 @@ Translation file `templates/webui/myfeature.de.json` used by this menu entry
 }
 
 ```
+
+### Other examples
 
 You can also reference a already existing menu group or sub group to add more entries
 
