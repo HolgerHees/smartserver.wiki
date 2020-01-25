@@ -6,7 +6,7 @@ Ideas for upcoming pages
 - [[Main Features]]
 - [How to start and create your own setup](Setup)
   - [Recommended Hardware](http://www.intranet-of-things.com/smarthome/infrastructure/server/)
-  - Recommended partition setup
+  - [Recommended partition setup](wiki/Setup:-Partitions)
   - [How vagrant and ansible works together (staging/production)](wiki/Setup:-Usage-of-ansible)
 - Concepts and file organization
   - config folder
