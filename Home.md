@@ -9,7 +9,7 @@
   - [Differences between staging and production](./Setup:-Differences-between-staging-and-production)
 - [Configuration](Config)
 - Examples & HowTo's
-  - How to add your own feature /device as an ansible role
+  - [How to add your own feature /device as an ansible role](./HowTo:-Ansible-roles)
   - How to register a menu entry in the webui
   - How to register a subdomain
   - [How to encrypt the vault folder](./HowTo:-Usage-of-vault-sh)
