@@ -6,6 +6,6 @@ The whole deployment is divided into a generic and a custom part. The generic pa
 
 It is not recommended to disabled any of them, but you are free to do it. In this case you have to handle all the dependency issues by your self. Any generic features can be disabled inside this file [server.yml](https://github.com/HolgerHees/smartserver/blob/master/server.yml).
 
-The second part is the custom part inside the folder [./config/myserver](https://github.com/HolgerHees/smartserver/tree/master/config/demo). Every file here is releated to your environment and should be modified to your needs.
+The second part is the custom part inside the folder `[./config/myserver](https://github.com/HolgerHees/smartserver/tree/master/config/demo)`. Every file here is releated to your environment and should be modified to your needs.
 
 
