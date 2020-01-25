@@ -1,6 +1,6 @@
 ## Recommendation for hard disk partitioning
 
-Based on the [recommended hardware setup](http://www.intranet-of-things.com/smarthome/infrastructure/server/), the system has two logical hard drives. 
+Based on the [recommended hardware setup (external)](http://www.intranet-of-things.com/smarthome/infrastructure/server/), the system has two logical hard drives. 
 
 The first one is the ssd, which is used for the boot, system, data and swap partition.
 
