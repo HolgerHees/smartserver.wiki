@@ -12,7 +12,7 @@
   - How to add your own feature /device as an ansible role
   - How to register a menu entry in the webui
   - How to register a subdomain
-  - [Usage of 'vault.sh' or how to encrypt the vault folder](./HowTo:-Usage-of-vault-sh)
+  - [How to encrypt the vault folder](./HowTo:-Usage-of-vault-sh)
   - [HTTPS/SSL & OpenVPN Certificates](./HowTo:-Certificates)
 
 If you miss a topic feel free to [write an issues](https://github.com/HolgerHees/smartserver/issues/new).
