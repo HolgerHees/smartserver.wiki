@@ -20,6 +20,6 @@
   - How to add your own feature /device as an ansible role
   - How to add or remove a menu entry in the webui
   - [Usage of 'vault.sh'](Usage-of-vault-sh)
-  - [Apache and ssl certificates](Apache-and-ssl-certificates)
+  - [Apache and ssl certificates](Certificates)
 
 If you miss a topic feel free to [write an issues](https://github.com/HolgerHees/smartserver/issues/new).

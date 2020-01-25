@@ -8,6 +8,8 @@ At the last mandatory step, modify the file `./config/myserver/env.yml`. Change 
 
 As an example you can use 192.168.0.50 for production and 192.168.1.50 for the staging system. This allows the skript to detect automatically if it is running on production or not.
 
+Additionally you can comment out any line inside the file `./config/myserver/roles.yml`. They are examples of the demo setup and show how include or add additional features.
+
 Now, run:
 
 ```bash
