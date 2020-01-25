@@ -8,7 +8,7 @@
   * [Differences staging / production](./Setup:-Differences-between-staging-and-production)
 * [Configuration](Config)
 * Examples
-  * [Custom ansible role](./HowTo:-Ansible-roles)
+  * [Custom ansible roles](./HowTo:-Ansible-roles)
   * Register a menu entry
   * Register a subdomain
   * [Encrypted vault folder](./HowTo:-Usage-of-vault-sh)
