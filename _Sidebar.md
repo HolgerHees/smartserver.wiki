@@ -1,3 +1,4 @@
+* [[Home]]
 * [[Motivation]]
 * [[Main Features]]
 * [How to start](Setup)
