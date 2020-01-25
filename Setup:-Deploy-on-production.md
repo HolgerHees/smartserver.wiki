@@ -5,7 +5,7 @@ The [initial described deployment](Setup) was a staging deployment which runs in
 If you want to apply it to your production system you have to do the following steps.
 
 1. Configure your network with the same ip as defined in `./config/myserver/env.yml` for the key `production_ip`
-2. Mount the partitions from the [partition setup](wiki/Setup:-Partitions). It is optional but recommended. If they not exists, `/dataDisk` and `/dataRaid` are created as normal folders.
+2. Mount the partitions from the [partition setup](../wiki/Setup:-Partitions). It is optional but recommended. If they not exists, `/dataDisk` and `/dataRaid` are created as normal folders.
 3. Install ansible
 4. Clone this project and run from inside this folder
 
