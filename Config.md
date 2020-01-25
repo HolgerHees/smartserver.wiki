@@ -20,7 +20,7 @@ roles/apache_proxy | [example](https://github.com/HolgerHees/smartserver/tree/ma
 vault              | [example](https://github.com/HolgerHees/smartserver/tree/master/config/demo/vault) | Folder which contains encrypted [vault files](Usage-of-vault-sh)
 vault/vault.yml    | [example](https://github.com/HolgerHees/smartserver/blob/master/config/demo/vault/vault.yml) | Encrypted vault file with all used usernames and passwords
 vault/easy-rsa     | | Encrypted easyras certificates for `openvpn_mobile`. To see how to create, check [how to create certificates](Certificates). 
-vault/letsencrypt  | | Encrypted letsencrypt certificates for `apache_ssl?. To see how to create, check [how to create certificates](Certificates). 
+vault/letsencrypt  | | Encrypted letsencrypt certificates for `apache_ssl`. To see how to create, check [how to create certificates](Certificates). 
 vault/openvpn      | | Encrypted shared key for `openvpn_cloud`. To see how to create, check [how to create certificates](Certificates). 
 
 
