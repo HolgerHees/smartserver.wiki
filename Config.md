@@ -16,7 +16,7 @@ server.ini         | [example](https://github.com/HolgerHees/smartserver/blob/ma
 env.yml            | [example](https://github.com/HolgerHees/smartserver/blob/master/config/demo/env.yml) | Base configuration like ip addresses, dns name, server name, language, geo location, timezone
 roles.yml          | [example](https://github.com/HolgerHees/smartserver/blob/master/config/demo/roles.yml) | File where you can enable/include custom features
 roles              | | Folder where all your custom features are stored
-roles/apache_proxy | [example](https://github.com/HolgerHees/smartserver/tree/master/config/demo/roles/apache_proxy) | Example feature which shows how to include external devices with apache proxies. To know more about custom features, check [how to create custom ansible roles](./HowTo:-Ansible-roles)
+roles/apache_proxy | [example](https://github.com/HolgerHees/smartserver/tree/master/config/demo/roles/apache_proxy) | Example feature which shows how to include external devices with apache proxies. To know more about custom features, check [how to create custom ansible roles](./HowTo:-Ansible-roles).
 vault              | | Folder which contains encrypted [vault files](./HowTo:-Usage-of-vault-sh)
 vault/vault.yml    | [example](https://github.com/HolgerHees/smartserver/blob/master/config/demo/vault/vault.yml) | Encrypted vault file with all used usernames and passwords
 vault/easy-rsa     | | Encrypted easyras certificates for `openvpn_mobile`. To see how to create, check [how to create certificates](./HowTo:-Certificates). 
