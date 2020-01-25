@@ -8,10 +8,11 @@
   - [Deploy on production or how to use ansible](./Setup:-Deploy-on-production)
   - [Differences between staging and production](./Setup:-Differences-between-staging-and-production)
 - [Configuration](Config)
-- Custom features
+- Examples & HowTo's
   - How to add your own feature /device as an ansible role
-  - How to add or remove a menu entry in the webui
-  - [Usage of 'vault.sh'](Usage-of-vault-sh)
-  - [Certificates](Certificates)
+  - How to register a menu entry in the webui
+  - How to register a subdomain
+  - [Usage of 'vault.sh'](./HowTo:-Usage-of-vault-sh)
+  - [Certificates](./HowTo:-Certificates)
 
 If you miss a topic feel free to [write an issues](https://github.com/HolgerHees/smartserver/issues/new).

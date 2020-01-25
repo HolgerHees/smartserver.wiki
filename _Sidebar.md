@@ -7,6 +7,9 @@
   * [Deploy on production](./Setup:-Deploy-on-production)
   * [Differences staging / production](./Setup:-Differences-between-staging-and-production)
 * [Configuration](Config)
-* Custom features
-  * [Usage of 'vault.sh'](Usage-of-vault-sh)
-  * [Certificates](Apache-and-ssl-certificates)
+* Examples
+  * Custom ansible role
+  * Register a menu entry
+  * Register a subdomain
+  * [Usage of 'vault.sh'](./HowTo:-Usage-of-vault-sh)
+  * [Certificates](./HowTo:-Apache-and-ssl-certificates)
