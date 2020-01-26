@@ -4,7 +4,7 @@ The configuration of openhab is outsourced to a external custom repository. That
 
 The repository should contain the following file and directory structure.
 
-### Used as symbolic links
+### Symbolic links
 
 The following ones are referenced as symbolic links from the openhab installation.
 
@@ -22,7 +22,7 @@ conf/sitemaps/     | Folder | All sitemap definitions
 conf/transform/    | Folder | All transformation files. If not used, create an empty directory.
 python/custom/     | Folder | Additional jython classes. If not used, create an empty directory.
 
-### Copied as templates
+### Templates
 
 The following ones are copied to the openhab installation. They are processed as templates from ansible, which means that you can use ansible variables inside. This is useful to reference ip addresses or usernames and passwords from your vault file.
 
