@@ -10,7 +10,7 @@ The second part is the custom part inside the folder `./config/myserver` ([examp
 
 The folder contains the following files and directories
 
-File               | Example   | Description
+Name               | Example   | Description
 :------------------|:----------|:-----------
 server.ini         | [example](https://github.com/HolgerHees/smartserver/blob/master/config/demo/server.ini) | Initial config for ansible where the first word should match your config name
 env.yml            | [example](https://github.com/HolgerHees/smartserver/blob/master/config/demo/env.yml) | Base configuration like ip addresses, dns name, server name, language, geo location, timezone
