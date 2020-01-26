@@ -2,7 +2,9 @@
 
 The configuration of openhab is outsourced to a external custom repository. That means you must create a git repository, e.g. at github.com and move all your openhab related configurations to that repository. After that, set the checkout url in the variable `vault_openhab_config_git` in the file `config/myserver/vault/vault.yml`.
 
-The files and directories are handled in two different ways. One type is referenced as symbolic links and the other ones are handles as ansible templates. But all of them are mandatory, also if they are empty.
+The files and directories are handled in two different ways. One type is referenced as symbolic links and the other ones are handles as ansible templates. 
+
+All of them are mandatory, also if they are empty.
 
 ### Symbolic links
 
@@ -37,4 +39,4 @@ templates/udev/rules.d/     | Folder | Additional udev rules, like for special s
 
 A first starting point is always the [openhab documentation](https://www.openhab.org/docs/)
 
-Another good examples are the [custom repository](https://github.com/HolgerHees/openhab-config) used for the demo deployment. 
+An example, how the structure should look, is the [custom repository](https://github.com/HolgerHees/openhab-config) used for the demo deployment. 
