@@ -2,7 +2,7 @@
 
 The weather forecast service is using the rest api from [api.weather.mg](https://api.weather.mg/). 
 
-To use this service you need a custom login. 
+To use this service, you need a custom login. 
 
 Private usage is for free, so [contact them](https://www.meteogroup.com/support) to obtain your login data.
 
