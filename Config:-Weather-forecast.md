@@ -4,7 +4,7 @@ The weather forecast service is using the rest api from [api.weather.mg](https:/
 
 To use this service you need a custom login. 
 
-Private usage is for free, so [contact them](https://www.meteogroup.com/support) to obtain your own credentials.
+Private usage is for free, so [contact them](https://www.meteogroup.com/support) to obtain your login data.
 
 After you got it, set your username and password in the variables `vault_weather_api_username` and `vault_weather_api_password` in the file `config/myserver/vault/vault.yml`
  
