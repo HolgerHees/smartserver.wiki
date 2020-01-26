@@ -14,7 +14,7 @@ File               | Example   | Description
 :------------------|:----------|:-----------
 server.ini         | [example](https://github.com/HolgerHees/smartserver/blob/master/config/demo/server.ini) | Initial config for ansible where the first word should match your config name
 env.yml            | [example](https://github.com/HolgerHees/smartserver/blob/master/config/demo/env.yml) | Base configuration like ip addresses, dns name, server name, language, geo location, timezone
-roles.yml          | [example](https://github.com/HolgerHees/smartserver/blob/master/config/demo/roles.yml) | File where you can enable/include custom features
+roles.yml          | [example](https://github.com/HolgerHees/smartserver/blob/master/config/demo/roles.yml) | File where you can enable/include custom or optional generic features
 roles              | | Folder where all your custom features are stored
 roles/apache_proxy | [example](https://github.com/HolgerHees/smartserver/tree/master/config/demo/roles/apache_proxy) | Example feature which shows how to include external devices with apache proxies. To know more about custom features, check [how to create custom ansible roles](./HowTo:-Ansible-roles).
 vault              | | Folder which contains encrypted [vault files](./HowTo:-Usage-of-vault-sh)
@@ -23,5 +23,11 @@ vault/easy-rsa     | | Encrypted easyrsa certificates for `openvpn_mobile`. To k
 vault/letsencrypt  | | Encrypted letsencrypt certificates for `apache_ssl`. To know more about, check [how to create certificates](./HowTo:-Certificates). 
 vault/openvpn      | | Encrypted shared key for `openvpn_cloud`. To know more about, check [how to create certificates](./HowTo:-Certificates). 
 
+### Special optional variables
 
+The files `env.yml` and `vault/vault.yml` contains optional variables. They can be removed if:
+
+1. The optional generic roles are not enabled
+2. Custom roles are not using them
+3. Custom configurations, like [openhab configuration](./Config:-Openhab), is not referencing them
 

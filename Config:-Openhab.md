@@ -1,0 +1,40 @@
+## Custom openhab configuration
+
+The configuration of openhab is outsourced to a external custom repository. That means you must create a git repository, e.g. at github.com and move all your openhab related configurations to that repository. After that, set the checkout url in the variable `vault_openhab_config_git` in the file `config/myserver/vault/vault.yml`.
+
+The repository should contain the following file and directory structure.
+
+### Used as symbolic links
+
+The following ones are referenced as symbolic links from the openhab installation.
+
+File               | Type   | Description
+:------------------|:-------|:-----------
+start.sh           | File   | Modified start.sh file which allows you to add additional serial ports to openhab. If not necessary, just copy the original start.sh file.
+addons/            | Folder | All your addons configurations
+conf/automation/   | Folder | All jython scripts. If not used, create an empty directory.
+conf/html/         | Folder | All static html. If not used, create an empty directory.
+conf/icons/        | Folder | Additional icons. If not used, create an empty directory.
+conf/items/        | Folder | Item definitions
+conf/persistence/  | Folder | Persistance configurations
+conf/rules/        | Folder | All rule files. If not used, create an empty directory.
+conf/sitemaps/     | Folder | All sitemap definitions
+conf/transform/    | Folder | All transformation files. If not used, create an empty directory.
+python/custom/     | Folder | Additional jython classes. If not used, create an empty directory.
+
+### Copied as templates
+
+The following ones are copied to the openhab installation. They are processed as templates from ansible, which means that you can use ansible variables inside. This is useful to reference ip addresses or usernames and passwords from your vault file.
+
+File                        | Type   | Description
+:---------------------------|:-------|:-----------
+templates/habpanel.config   | File   | Custom habpanel configuration. If not used, create an empty file.
+templates/services/         | Folder | All service definitions
+templates/things/           | Folder | All thing definitions
+templates/udev/rules.d/     | Folder | Additional udev rules, like for special serial or usb ports. If not used, create an empty directory.
+
+### Examples and documentation
+
+A first starting point is always the [openhab documentation](https://www.openhab.org/docs/)
+
+Another good examples are the [custom repository](https://github.com/HolgerHees/openhab-config) used for the demo deployment. 

@@ -7,6 +7,8 @@
   * [Deploy on production](./Setup:-Deploy-on-production)
   * [Differences staging / production](./Setup:-Differences-between-staging-and-production)
 * [Configuration](Config)
+  - [Openhab](./Config:-Openhab)
+  - [Weather forecast](./Config:-Weather-forecast)
 * Examples
   * [Custom ansible roles](./HowTo:-Ansible-roles)
   * [Register a menu entry](./HowTo:-Menu-entries)
