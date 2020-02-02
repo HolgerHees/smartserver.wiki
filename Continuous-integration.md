@@ -14,7 +14,7 @@ The reason for this extreme long runtime on TravisCI is the very slow hardware. 
 
 ### Custom solution
 
-So after this evaluation experiments, I decided to develop an continuous integration services by my self. The result can be found in the role [ci_service](https://github.com/HolgerHees/smartserver/tree/master/roles/ci_service)
+After this evaluation experiments, I decided to develop an continuous integration services by my self. The result can be found in the role [ci_service](https://github.com/HolgerHees/smartserver/tree/master/roles/ci_service)
 
 It is running permanently on my production machine and checks every 5 minutes the git repository. For a new commit it starts a job in background which deploys the whole setup with vagrant in a virtual machine. 
 
@@ -22,11 +22,11 @@ It is running permanently on my production machine and checks every 5 minutes th
 
 It provides the following features
 
-- github status integration
-- email notifications
-- deployment retries on temporary network issues
-- a command line tool to maintain deployment (start,restart,stop,status,cleanup)
-- a web ui to inspect deployment jobs.
+- Github status integration
+- Email notifications
+- Deployment retries on temporary network issues
+- Command line tool to maintain deployment (start,restart,stop,status,cleanup)
+- Web ui to inspect deployment jobs.
 
 The pending, success and failure state reported to github and visualized in their UI.
 
