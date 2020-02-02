@@ -6,7 +6,7 @@ Both services are providing an easy way to connect your git repository with thei
 
 With both services I had no success with this deployment project.
 
-Appveyor was failing because it was providing just ~2GB of memory which is not enough. We need at least 7GB to run vagrant and virtualbox.
+Appveyor was failing because it was providing just ~2GB of memory which is not enough. The deployment needs at least 7GB memory to run vagrant and virtualbox.
 
 TravisCI was almost successful. They provide 7GB memory for free for open sources projects but the runtime was limited to 50 minutes. After I described my project, they increased the runtime limit to 180 minutes. With that, the suse deployment was done after 170 minutes, but every time when there was a network delay, it was crashing too. The fedora deployment which needs 10 minutes more time was never done successful. 
 
