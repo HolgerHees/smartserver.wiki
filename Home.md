@@ -16,6 +16,6 @@
   - [Register a subdomain](./HowTo:-Subdomains)
   - [Encrypt the vault folder](./HowTo:-Usage-of-vault-sh)
   - [HTTPS/SSL & OpenVPN Certificates](./HowTo:-Certificates)
-- [Continues integration](./Continues-integration)
+- [Continuous integration](./Continuous-integration)
 
 If you miss a topic feel free to [write an issues](https://github.com/HolgerHees/smartserver/issues/new).
