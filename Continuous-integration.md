@@ -12,13 +12,29 @@ TravisCI was almost successful. They provide 7GB memory for free for open source
 
 The reason for this extreme long runtime on TravisCI is the very slow hardware. On my [atom based hardware](http://www.intranet-of-things.com/smarthome/infrastructure/server/) it needs just 50 minutes for a full deployment in a virtual machine.
 
+### Custom solution
+
 So after this evaluation experiments, I decided to develop an continuous integration services by my self. The result can be found in the role [ci_service](https://github.com/HolgerHees/smartserver/tree/master/roles/ci_service)
 
-It is running permanently on my production machine and checks every 5 minutes the git repository. For a new commit it starts a job in background which deploys the whole setup with vagrant in a virtual machine. The pending, success and failure state is reported to github and visualized in their UI.
+It is running permanently on my production machine and checks every 5 minutes the git repository. For a new commit it starts a job in background which deploys the whole setup with vagrant in a virtual machine. 
+
+### It provides the following features
+
+- github status integration
+- email notifications
+- deployment retries on temporary network issues
+- a command line tool to maintain deployment (start,restart,stop,status,cleanup)
+- a web ui to inspect deployment jobs.
+
+### Github integration
+
+The pending, success and failure state reported to github and visualized in their UI.
 
 ![Github](img/deployment_github.jpg "Github history")
 
-Additionally it provides a web ui to inspect deployment jobs.
+### Web UI
+
+You can explore current running and older deployments, including analyzing the log file.
 
 ![Overview](img/deployment_overview.jpg "Overview")
 
