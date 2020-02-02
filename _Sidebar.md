@@ -15,3 +15,4 @@
   * [Register a subdomain](./HowTo:-Subdomains)
   * [Encrypted vault folder](./HowTo:-Usage-of-vault-sh)
   * [SSL & VPN Certificates](./HowTo:-Certificates)
+* [Continues integration](./Continues-integration)
