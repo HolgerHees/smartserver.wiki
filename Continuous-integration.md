@@ -24,9 +24,10 @@ It provides the following features
 
 - Github status integration
 - Email notifications
+- Multiple deployments (demo setup on suse and fedora)
 - Deployment retries on temporary network issues
 - Command line tool to maintain deployment (start,restart,stop,status,cleanup)
-- Web ui to inspect deployment jobs.
+- Web ui to inspect deployment jobs with colorized log files
 
 The pending, success and failure state reported to github and visualized in their UI.
 
