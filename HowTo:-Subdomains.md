@@ -45,8 +45,8 @@ https://mysubdomain.<yourservername>/proxy/
 To force other authentication methods
 
 ```
-https://fa_mysubdomain.<yourservername>/
-https://fa_mysubdomain.<yourservername>/proxy/
-https://ba_mysubdomain.<yourservername>/
-https://ba_mysubdomain.<yourservername>/proxy/
+https://fa-mysubdomain.<yourservername>/
+https://fa-mysubdomain.<yourservername>/proxy/
+https://ba-mysubdomain.<yourservername>/
+https://ba-mysubdomain.<yourservername>/proxy/
 ```
