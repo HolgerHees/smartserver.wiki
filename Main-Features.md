@@ -55,11 +55,9 @@ All container images are either direct images from official docker hub repositor
 ### Seamless DNS resolving between public VPN and private WLAN
 After the security hole in nextcloud, I decided to close all public ports. The only way to reach the system from outside is through a vpn connection. 
 
-The typical way is then to route all traffic through this vpn and your dns server will resolve the server name to a private ip. The disadvance of that way is that it will slow down the normal traffic on your phone too.
+When the connection is applied, all dns request are going thrue the vpn and are answered by our private dns server (which is part of this deployment). All other traffic is not redirected to prevent that normal internet traffic is slowing down. Our dns server is forwarding everything to public dns servers except requests for our private server. They are resolved to our internal IP which is available thrue the vpn too.
 
-I choosed a different way. If you are connected with your vpn all traffic is still routed in a normal way. So no traffic will be routed through your vpn. Now the server name is registered on a public dns server and is always resolving to 127.0.0.1. So if any apps or the browser wants to talk to your server, they will talk to the vpn endpoint and indirect with your server without slowing down the normal traffic.
-
-If you are at home in your private wlan, the servername will be resolved by your private dns server (which is part of this deployment) and resolve directly to the private ip address in your network. Means, also here is no performance loss.
+If you are at home in your private wlan, you are talking directly to our dns server and he resolve directly to the private ip address in your network.
 
 With this way, you can use all apps (openhab, nextcloud, news reader, camera viewer, keepass etc.) from everywhere, regardless if you are at home or away. The only thing you have to do, if you are away, is clicking on a openvpn button before you use the app. In your private network at home they work without the need of pressing the vpn button first.
 
