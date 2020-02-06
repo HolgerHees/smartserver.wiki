@@ -22,7 +22,7 @@ To add a menu entry inside a new menu group and subgroup
 ```
 var mainGroup = mx.Menu.addMainGroup('myfeatures', 1000, '{i18n_MyGroupTitle}');
 var subGroup = mainGroup.addSubGroup('myfeature1', 100, '{i18n_MySubGroupTitle}');
-subGroup.addUrl(100, 'url', '//myfeature.{host}/', '{i18n_MyFeatureTitle}', '{i18n_MyFeatureInfo}', false);
+subGroup.addUrl('myfeature', 100, 'url', '//myfeature.{host}/', '{i18n_MyFeatureTitle}', '{i18n_MyFeatureInfo}', false);
 
 ```
 
@@ -64,7 +64,7 @@ If you want to add pure html instead of an menu entry use
 
 ```
 var subGroup = mx.Menu.getMainGroup('automation').addSubGroup('test', 900, '{i18n_MySubGroup}');
-subGroup.addHtml(100, '<div><p>I'm pure html</p></div>', function(){ console.log('I\'m called when you click on my sub group entry') });
+subGroup.addHtml('myhtml', 100, '<div><p>I'm pure html</p></div>', function(){ console.log('I\'m called when you click on my sub group entry') });
 ```
 
 For a good example check [proxy.js](https://github.com/HolgerHees/smartserver/blob/master/config/demo/roles/apache_proxy/templates/webui/proxy.js) from `apache_proxy` demo rule
