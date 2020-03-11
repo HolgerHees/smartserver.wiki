@@ -6,7 +6,7 @@ But whats happen with docker containers and installed software from github repos
 
 The problem with docker containers could be solved by using always the latest images and call "docker pull" from time to time. This updates your image to the latest version but at the same time, you have not much control about the version you want to install.
 
-For github there is no solution so far, except you call "gut pull" and recompile everything.
+For github there is no solution so far, except you call "git pull" and recompile everything.
 
 ### Update notifier
 
