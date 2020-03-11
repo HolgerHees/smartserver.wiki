@@ -16,6 +16,8 @@
   - [Register a subdomain](./HowTo:-Subdomains)
   - [Encrypt the vault folder](./HowTo:-Usage-of-vault-sh)
   - [HTTPS/SSL & OpenVPN Certificates](./HowTo:-Certificates)
-- [Continuous integration](./Continuous-integration)
+- Special Ansible Roles
+    - [Continuous integration](./Continuous-integration)
+    - [Update checker](./Update-check)
 
 If you miss a topic feel free to [write an issues](https://github.com/HolgerHees/smartserver/issues/new).

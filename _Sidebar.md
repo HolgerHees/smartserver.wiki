@@ -15,4 +15,6 @@
   * [Register a subdomain](./HowTo:-Subdomains)
   * [Encrypted vault folder](./HowTo:-Usage-of-vault-sh)
   * [SSL & VPN Certificates](./HowTo:-Certificates)
-* [Continuous integration](./Continuous-integration)
+* Roles
+    * [Continuous integration](./Continuous-integration)
+    * [Update checker](./Update-check)
