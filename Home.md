@@ -17,7 +17,7 @@
   - [Encrypt the vault folder](./HowTo:-Usage-of-vault-sh)
   - [HTTPS/SSL & OpenVPN Certificates](./HowTo:-Certificates)
 - Special Ansible Roles
-    - [Continuous integration](./Continuous-integration)
-    - [Update checker](./Update-check)
+    - [Continuous integration](./Roles:-Continuous-integration)
+    - [Update checker](./Roles:-Update-check)
 
 If you miss a topic feel free to [write an issues](https://github.com/HolgerHees/smartserver/issues/new).

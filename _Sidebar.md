@@ -16,5 +16,5 @@
   * [Encrypted vault folder](./HowTo:-Usage-of-vault-sh)
   * [SSL & VPN Certificates](./HowTo:-Certificates)
 * Roles
-    * [Continuous integration](./Continuous-integration)
-    * [Update checker](./Update-check)
+    * [Continuous integration](./Roles:-Continuous-integration)
+    * [Update checker](./Roles:-Update-check)
