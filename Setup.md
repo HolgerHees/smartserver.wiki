@@ -1,4 +1,36 @@
-### How to start and create your own setup
+### How to start 
+
+Install [Vagrant](https://www.vagrantup.com/) and [VirtualBox](https://www.virtualbox.org/). The virtual machine needs at least 6GB of memory. On production I run it on a 4 core atom processor with 32GB memory, but 16GB should be fine too.
+
+For an [opensuse](https://www.opensuse.org/) based demo setup, run:
+
+```bash
+vagrant --config=demo --os=suse up
+```
+
+Or if you want to try a beta version of an [fedora](https://getfedora.org/) based demo setup, run:
+
+```bash
+vagrant --config=demo --os=fedora up
+```
+
+If the deployment is done, add the folowing entries to your host file.
+
+```bash
+192.168.1.50    smartserver.test
+192.168.1.50    nextcloud.smartserver.test
+192.168.1.50    kibana.smartserver.test
+192.168.1.50    openhab.smartserver.test
+192.168.1.50    netdata.smartserver.test
+192.168.1.50    grafana.smartserver.test
+192.168.1.50    ba.smartserver.test
+```
+
+As everything is ready, open https://smartserver.test/ in your webbrower and login with username "testuser" and password "test".
+
+Maybe you have to accept the certificate for all individual subdomains separately, because they are selfsigned in the demo setup.
+
+### Create your own setup
 
 To start, copy the folder `./config/demo/` to `./config/myserver`. 
 
