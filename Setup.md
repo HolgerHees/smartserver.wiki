@@ -1,6 +1,6 @@
 ### How to start 
 
-Install [Vagrant](https://www.vagrantup.com/) and [VirtualBox](https://www.virtualbox.org/). The virtual machine needs at least 6GB of memory.
+Install [Vagrant](https://www.vagrantup.com/) and [VirtualBox](https://www.virtualbox.org/) and that's all. The virtual machine needs at least 6GB of memory.
 
 For an [opensuse](https://www.opensuse.org/) based demo setup, run:
 
