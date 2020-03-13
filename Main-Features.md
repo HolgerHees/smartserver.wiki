@@ -99,8 +99,8 @@ There are also some helper tools to provide additional functionalities like
 - The "service watcher" to verify that all needed services are running and no one died
 - A script to check netdata for any alert and inform openhab about it
 - The picture of the day image fetcher, to fetch images from bing.com, for the webui
-- A [continues integration](./Roles:-Continuous-integration) service to verify all of your changes if they run properly and don't break your setup
-- And a [update checker](./Roles:-Update-check) to keep all your software running as docker containers or from github projects up to date.
+- A [continues integration](./Roles:-Continuous-integration) service to verify changes if they run properly and don't break your setup
+- And a [update checker](./Roles:-Update-check) to keep all your software, running as containers or from github projects, up to date.
 
 ### Use case of everything
 To see how everything is used in a real scenario, check my web page
