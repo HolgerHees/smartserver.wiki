@@ -93,12 +93,14 @@ With this way, you can use all apps (openhab, nextcloud, news reader, camera vie
 ### VPN based private cloud between 2 identical smart servers
 This vpn is a connection between my server and a similar server from a friend. Each of us is providing backup space for the other one. This is used for an additional userdata backup, spatially separated and encrypted with my other project [cloudsync](https://github.com/HolgerHees/cloudsync) (is also part of this deployment). The first userdata "backup" of my raid setup.
 
-### Helper script
-There are also some helper scripts to provide additional functionalities like
+### Helper script and tools
+There are also some helper tools to provide additional functionalities like
 
-- a service check script to verify that all needed services are running and no one died
-- a script to check netdata for any alert and inform openhab about it
-- the picture of the day image fetcher, from bing.com, for the webui
+- The "service watcher" to verify that all needed services are running and no one died
+- A script to check netdata for any alert and inform openhab about it
+- The picture of the day image fetcher, to fetch images from bing.com, for the webui
+- A [continues integration](./Roles:-Continuous-integration) service to verify all of your changes if they run properly and don't break your setup
+- And a [update checker](./Roles:-Update-check) to keep all your software running as docker containers or from github projects up to date.
 
 ### Use case of everything
 To see how everything is used in a real scenario, check my web page
