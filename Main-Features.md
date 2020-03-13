@@ -1,65 +1,35 @@
 ## Overview about main features
 
-- [VPN based private cloud between 2 identical smart servers](#vpn-based-private-cloud-between-2-identical-smart-servers)
+- [Nextcloud and onlyoffice for your content cloud](#nextcloud-for-your-content-cloud)
+- [OpenHAB as a central smarthome broker](#openhab-as-a-central-smarthome-broker)
 - [Central logging with fluentd, elasticsearch, kibana and elastalert](#central-logging-with-fluentd-elasticsearch-kibana-and-elastalert)
 - [Servermonitoring with netdata](#servermonitoring-with-netdata)
 - [Grafana and InfluxDB for visualisation](#grafana-and-influxdb-for-visualisation)
-- [OpenHAB as a central smarthome broker](#openhab-as-a-central-smarthome-broker)
-- [Nextcloud for your content cloud](#nextcloud-for-your-content-cloud)
 - [Containerized environment](#containerized-environment)
 - [Seamless DNS resolving between public VPN and private WLAN](#seamless-dns-resolving-between-public-vpn-and-private-wlan)
+- [VPN based private cloud between 2 identical smart servers](#vpn-based-private-cloud-between-2-identical-smart-servers)
 - [Main responsive WebUI](#main-responsive-webui)
 - [Different authentication methods](#different-authentication-methods)
 - [Helper script](#Helper-script)
 - [Use case of everything](#Use-case-of-everything)
 
-### VPN based private cloud between 2 identical smart servers
-This vpn is a connection between my server and a similar server from a friend. Each of us is providing backup space for the other one. This is used for an additional userdata backup, spatially separated and encrypted with my other project [cloudsync](https://github.com/HolgerHees/cloudsync) (is also part of this deployment). The first userdata "backup" of my raid setup.
+### Nextcloud and onlyoffice for your content cloud
+For the place where you can store all your documents, files and photos, including autoupload from your phone, [nextcloud](https://nextcloud.com/) is used.
 
-### Central logging with fluentd, elasticsearch, kibana and elastalert
-It was always annoying to check 20 different log files to verify if everything is running fine. Also the fact that you have to check everything manually and that you have to login to the server. Sometimes I was not aware that there is a different specific logfile for a service, so I just missed errors or warnings.
+Documents like odt, doc, docx, rtf, ods, xls, xlsx, odp, ppt, pptx and a lot more can be viewed and edited with the powerful lightway office solution [onlyoffice](https://www.onlyoffice.com/). It is compareable with google docs and well integrated into nextcloud as a local hostet instance.
 
-The central logging setup is a way to solve all of that problems. 
+![Onlyoffice](img/onlyoffice_small.jpg "Onlyoffice text document")
 
-1. [fluentd](https://www.fluentd.org/) is collecting all log messages and convert it to a generic format. For every deployed service I wrote a config to explain fluentd where and how to read this log messages. At the end fluentd is storing it inside elasticsearch to make it available in a central datastore.
-
-2. [elasticsearch](https://www.elastic.co/products/elasticsearch) is used, as I mentioned, as a central datastore for all log messages. A cleanup job is deleting messages older then 14 days to limit the amount of used disk space. Additionally it provides a REST api which makes it possible to query your log files from any custom service like I do inside openhab.
-
-3. [elastalert](https://github.com/Yelp/elastalert) is used as a notification service. It is running as a cron job and is checking every minute for new log messages with the log level ERROR or WARN. If it finds some, it will send an alert email. Maybe later it will be replaced by the alerting system provided by the [opendistro elasticsearch](https://opendistro.github.io/for-elasticsearch/) distribution. Currently this alerting system is not able to send mails.
-
-4. [kibana](https://www.elastic.co/products/kibana) is used as the visualization part, to make it possible to check your logs in a comfortable way. You can also search for specific messages or export them.
-
-### Servermonitoring with netdata
-For the server monitoring [netdata](https://www.netdata.cloud/) is used. It is a perfect fit for a server deployment like this. It runs more or less out of the box. Just minor configuration changes are needed. It measures more then 2000 metrics every second in a very lightweight way. It provides a very nice interface to visualize. It provides an build in alarm system. It stores selected data in influxdb to make it usable by other services. And it provides an API endpoint to read the alarm values to integrate it e.g. in the main webui or in openhab.
-
-### Grafana and InfluxDB for visualisation
-[grafana](https://grafana.com/) is use together with [influxdb](https://www.influxdata.com/products/influxdb-overview/) as a central chart/diagram service. Its visualizing values from netdata and all values from openhab in a beautiful way. Later this diagrams are integrated in openhab.
-
-### OpenHAB as a central smarthome broker
-[openhab](https://www.openhab.org/) is used as the main system to provide everything which makes a smarthome smart. It provides hundreds of plugins(bindings) to connect nearly everything and makes it available to a very powerful rule system to control them. Additionally it provides several UI's like a webui, a tablet optimized web ui and a android and ios app. I provided some examples on my smarthome website [http://www.intranet-of-things.com/smarthome/infrastructure/control/phone/](http://www.intranet-of-things.com/smarthome/infrastructure/control/phone/)
-
-### Nextcloud for your content cloud
-For the place where you can store all your files and photos, including autoupload from your phone, [nextcloud](https://nextcloud.com/) is used. But for me, the much more important features are the newsreader and the password manager.
+But for me, the much more important features are the newsreader and the password manager.
 
 The [newsreader](https://apps.nextcloud.com/apps/news) is fetching a lot of different rss feeds and makes them available for reading in a webui or on my phone and tablet. If I read an article it is marked as read and synchronized with all other devices where I can continue to read, like at home in the morning on my tablet and later in the train on my phone.
 
 The [password manager](https://apps.nextcloud.com/apps/keeweb) is based on encrypted keepass files and provides a web ui to maintain it. As the data are stored in a keepass file, you can also use a lot of apps to open and maintain it on your phone (including autofill on android)
 
-### Containerized environment
-A lot of services, currently apache, elasticsearch, grafana, influxdb, kibana, mariadb (mysql), mosquitto, redis and vsftp, are running as containers. 
+### OpenHAB as a central smarthome broker
+[openhab](https://www.openhab.org/) is used as the main system to provide everything which makes a smarthome smart. It provides hundreds of plugins(bindings) to connect nearly everything and makes it available to a very powerful rule system to control them. Additionally it provides several UI's like a webui, a tablet optimized web ui and a android and ios app. I provided some examples on my smarthome website [http://www.intranet-of-things.com/smarthome/infrastructure/control/phone/](http://www.intranet-of-things.com/smarthome/infrastructure/control/phone/)
 
-There are 2 main reasons for it. The first one is the much easier configuration and deployment. You must not take care about any distribution specific behavior. All container images are running unchanged on any linux distribution. The second reason is the security aspect. Specially for the ftp server which are needed by some outdoor cameras to upload their images.
-
-All container images are either direct images from official docker hub repositories or are created during the deployment where the Dockerfile is using an official image. Means there is no image used from any untrusted source.
-
-### Seamless DNS resolving between public VPN and private WLAN
-After the security hole in nextcloud, I decided to close all public ports. The only way to reach the system from outside is through a vpn connection. 
-
-When the connection is applied, all dns request are going thrue the vpn and are answered by our private dns server (which is part of this deployment). All other traffic is not redirected to prevent that normal internet traffic is slowing down. Our dns server is forwarding everything to public dns servers except requests for our private server. They are resolved to our internal IP which is available thrue the vpn too.
-
-If you are at home in your private wlan, you are talking directly to our dns server and he resolve directly to the private ip address in your network.
-
-With this way, you can use all apps (openhab, nextcloud, news reader, camera viewer, keepass etc.) from everywhere, regardless if you are at home or away. The only thing you have to do, if you are away, is clicking on a openvpn button before you use the app. In your private network at home they work without the need of pressing the vpn button first.
+![Openhab](img/openhab_small.jpg "Openhab main screen")
 
 ### Main responsive WebUI
 The WebUI is a web application where all services with an web interface are embedded.
@@ -84,6 +54,44 @@ To login into the WebUI, you can choose between 3 different authentication metho
 In the demo deployment, only form auth and basic auth is available. For the openid connect based variant you have to create an account and register your application as an allowed client yourself. The default authentication method is form auth. If you want to force basic auth, just prefix the domain name with "ba." or any subdomain with "ba-".
 
 If you configure openid connect propperly. Then this is the default authentication method. To force form auth, prefix the domain name with "fa." or any subdomain with "fa-". Forcing basic auth works here in the same way too.
+
+### Central logging with fluentd, elasticsearch, kibana and elastalert
+It was always annoying to check 20 different log files to verify if everything is running fine. Also the fact that you have to check everything manually and that you have to login to the server. Sometimes I was not aware that there is a different specific logfile for a service, so I just missed errors or warnings.
+
+The central logging setup is a way to solve all of that problems. 
+
+1. [fluentd](https://www.fluentd.org/) is collecting all log messages and convert it to a generic format. For every deployed service I wrote a config to explain fluentd where and how to read this log messages. At the end fluentd is storing it inside elasticsearch to make it available in a central datastore.
+
+2. [elasticsearch](https://www.elastic.co/products/elasticsearch) is used, as I mentioned, as a central datastore for all log messages. A cleanup job is deleting messages older then 14 days to limit the amount of used disk space. Additionally it provides a REST api which makes it possible to query your log files from any custom service like I do inside openhab.
+
+3. [elastalert](https://github.com/Yelp/elastalert) is used as a notification service. It is running as a cron job and is checking every minute for new log messages with the log level ERROR or WARN. If it finds some, it will send an alert email. Maybe later it will be replaced by the alerting system provided by the [opendistro elasticsearch](https://opendistro.github.io/for-elasticsearch/) distribution. Currently this alerting system is not able to send mails.
+
+4. [kibana](https://www.elastic.co/products/kibana) is used as the visualization part, to make it possible to check your logs in a comfortable way. You can also search for specific messages or export them.
+
+### Servermonitoring with netdata
+For the server monitoring [netdata](https://www.netdata.cloud/) is used. It is a perfect fit for a server deployment like this. It runs more or less out of the box. Just minor configuration changes are needed. It measures more then 2000 metrics every second in a very lightweight way. It provides a very nice interface to visualize. It provides an build in alarm system. It stores selected data in influxdb to make it usable by other services. And it provides an API endpoint to read the alarm values to integrate it e.g. in the main webui or in openhab.
+
+### Grafana and InfluxDB for visualisation
+[grafana](https://grafana.com/) is use together with [influxdb](https://www.influxdata.com/products/influxdb-overview/) as a central chart/diagram service. Its visualizing values from netdata and all values from openhab in a beautiful way. Later this diagrams are integrated in openhab.
+
+### Containerized environment
+A lot of services, like apache, php, elasticsearch, kibana, grafana, influxdb, mariadb (mysql), mosquitto, redis, vsftp and onlyoffice are running as containers. 
+
+There are 2 main reasons for it. The first one is the much easier configuration and deployment. You must not take care about any distribution specific behavior. All container images are running unchanged on any linux distribution. The second reason is the security aspect. Specially for the ftp server which are needed by some outdoor cameras to upload their images.
+
+All container images are either direct images from official docker hub repositories or are created during the deployment where the Dockerfile is using an official image. Means there is no image used from any untrusted source.
+
+### Seamless DNS resolving between public VPN and private WLAN
+After the security hole in nextcloud, I decided to close all public ports. The only way to reach the system from outside is through a vpn connection. 
+
+When the connection is applied, all dns request are going thrue the vpn and are answered by our private dns server (which is part of this deployment). All other traffic is not redirected to prevent that normal internet traffic is slowing down. Our dns server is forwarding everything to public dns servers except requests for our private server. They are resolved to our internal IP which is available thrue the vpn too.
+
+If you are at home in your private wlan, you are talking directly to our dns server and he resolve directly to the private ip address in your network.
+
+With this way, you can use all apps (openhab, nextcloud, news reader, camera viewer, keepass etc.) from everywhere, regardless if you are at home or away. The only thing you have to do, if you are away, is clicking on a openvpn button before you use the app. In your private network at home they work without the need of pressing the vpn button first.
+
+### VPN based private cloud between 2 identical smart servers
+This vpn is a connection between my server and a similar server from a friend. Each of us is providing backup space for the other one. This is used for an additional userdata backup, spatially separated and encrypted with my other project [cloudsync](https://github.com/HolgerHees/cloudsync) (is also part of this deployment). The first userdata "backup" of my raid setup.
 
 ### Helper script
 There are also some helper scripts to provide additional functionalities like

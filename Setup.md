@@ -19,6 +19,7 @@ If the deployment is done, add the folowing entries to your host file.
 ```bash
 192.168.1.50    smartserver.test
 192.168.1.50    nextcloud.smartserver.test
+192.168.1.50    onlyoffice.smartserver.test
 192.168.1.50    kibana.smartserver.test
 192.168.1.50    openhab.smartserver.test
 192.168.1.50    netdata.smartserver.test
