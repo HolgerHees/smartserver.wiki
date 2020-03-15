@@ -1,10 +1,10 @@
 ## Recommendation for hard disk partitioning
 
-Based on the [recommended hardware setup](http://www.intranet-of-things.com/smarthome/infrastructure/server/), the system has two logical hard drives. 
+Based on the [recommended hardware setup](http://www.intranet-of-things.com/smarthome/infrastructure/server/), the system has 3 physical hard drives. 
 
-The first one is the ssd, which is used for the boot, system, data and swap partition.
+The first one is a ssd, which is used for the boot, system, data and swap partition.
 
-The second one, which is a logical raid 1 with two physical hard disks, is used for the user data.
+The second and the third one are normal hard drives, combined as a raid 1 and used for user data.
 
 The whole setup looks like
 

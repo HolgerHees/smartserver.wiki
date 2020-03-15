@@ -4,7 +4,7 @@
 - [[Main Features]]
 - [How to start and create your own setup](Setup)
   - [Recommended Hardware](http://www.intranet-of-things.com/smarthome/infrastructure/server/)
-  - [Recommended partition setup](./Setup:-Partitions)
+  - [Harddisk Partitions](./Setup:-Partitions)
   - [Deploy on production or how to use ansible](./Setup:-Deploy-on-production)
   - [Differences between staging and production](./Setup:-Differences-between-staging-and-production)
 - [Configuration](Config)
