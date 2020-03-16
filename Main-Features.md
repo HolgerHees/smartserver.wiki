@@ -20,11 +20,13 @@ Documents like odt, doc, docx, rtf, ods, xls, xlsx, odp, ppt, pptx and a lot mor
 
 ![Onlyoffice](img/onlyoffice_small.jpg "Onlyoffice text document")
 
-But for me, the much more important features are the newsreader and the password manager.
+But for me, the much more important features are the newsreader, the password manager and the bookmark manager.
 
 The [newsreader](https://apps.nextcloud.com/apps/news) is fetching a lot of different rss feeds and makes them available for reading in a webui or on my phone and tablet. If I read an article it is marked as read and synchronized with all other devices where I can continue to read, like at home in the morning on my tablet and later in the train on my phone.
 
 The [password manager](https://apps.nextcloud.com/apps/keeweb) is based on encrypted keepass files and provides a web ui to maintain it. As the data are stored in a keepass file, you can also use a lot of apps to open and maintain it on your phone (including autofill on android)
+
+The [bookmark manager](https://apps.nextcloud.com/apps/bookmarks) provides a way to maintain all of your bookmarks. With the additional plugin [floccus for firefox](https://addons.mozilla.org/en-US/firefox/addon/floccus/) or [floccus for chrome](https://chrome.google.com/webstore/detail/floccus/fnaicdffflnofjppbagibeoednhnbjhg) you can synchronize them between your favorite browsers.
 
 ### OpenHAB as a central smarthome broker
 [openhab](https://www.openhab.org/) is used as the main system to provide everything which makes a smarthome smart. It provides hundreds of plugins(bindings) to connect nearly everything and makes it available to a very powerful rule system to control them. Additionally it provides several UI's like a webui, a tablet optimized web ui and a android and ios app. I provided some examples on my smarthome website [http://www.intranet-of-things.com/smarthome/infrastructure/control/phone/](http://www.intranet-of-things.com/smarthome/infrastructure/control/phone/)
