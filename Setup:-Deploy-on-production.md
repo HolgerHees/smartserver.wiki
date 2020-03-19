@@ -9,8 +9,8 @@ If you want to apply it to your production system, you have to do the following 
 2. Configure your network with the same ip as defined in `./config/myserver/env.yml` for the key `production_ip`
 3. Mount the partitions from the [partition setup](./Setup:-Partitions). It is optional but recommended. If they not exists, `/dataDisk` and `/dataRaid` are created as normal folders.
 4. Install ansible
-5. On Fedora one additional step is needed. For details check [additional needed step on fedora](#additional-step-on-fedora)
-5. Run from inside this folder
+5. On Fedora, one additional step is needed. For details check [additional needed step on fedora](#additional-step-on-fedora)
+5. To start the deployment, run
 
 ```bash
 ansible-playbook -i config/myserver/server.ini server.yml
