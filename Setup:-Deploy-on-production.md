@@ -13,7 +13,7 @@ If you want to apply it to your production system, you have to do the following 
 7. To start the deployment, run
 
 ```bash
-ansible-playbook -i config/myserver/server.ini server.yml
+sudo ansible-playbook -i config/myserver/server.ini server.yml
 ```
 
 It will detect that it runs on a production system and installs services from this setup if necessary.
@@ -21,13 +21,13 @@ It will detect that it runs on a production system and installs services from th
 If you use an [encrypted vault folder](Usage-of-vault-sh), you have to run:
  
 ```bash
-ansible-playbook -i config/myserver/server.ini --ask-vault-pass server.yml
+sudo ansible-playbook -i config/myserver/server.ini --ask-vault-pass server.yml
 ```
 
 If you want to apply only some ansible roles, you can restrict them by using the `--tags` parameter. e.g. to apply only the `nextcloud` role, run:
 
 ```bash
-ansible-playbook -i config/myserver/server.ini --tags "nextcloud" --ask-vault-pass server.yml
+sudo ansible-playbook -i config/myserver/server.ini --tags "nextcloud" --ask-vault-pass server.yml
 ```
 
 The differences between the staging and the production setup are explained [here](./Setup:-Differences-between-staging-and-production)
@@ -37,7 +37,7 @@ The differences between the staging and the production setup are explained [here
 On fedora an additional step is needed before you can start. You have to activate cgroups in version 1 to get docker working properly. To do that just run
 
 ```bash
-ansible-playbook -i config/myserver/server.ini utils/fedora.yml
+sudo ansible-playbook -i config/myserver/server.ini utils/fedora.yml
 ```
 
 this applies the needed changes and reboots the system. After a successful reboot you can continue with the deployment.
