@@ -37,7 +37,7 @@ The differences between the staging and the production setup are explained [here
 On fedora an additional step is needed before you can start. You have to activate cgroups in version 1 to get docker working properly. To do that just run
 
 ```bash
-ansible-playbook -i config/demo/server.ini utils/fedora.yml
+ansible-playbook -i config/myserver/server.ini utils/fedora.yml
 ```
 
 this applies the needed changes and reboots the system. After a successful reboot you can continue with the deployment.
