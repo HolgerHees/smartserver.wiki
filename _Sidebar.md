@@ -5,7 +5,7 @@
   * [Hardware](http://www.intranet-of-things.com/smarthome/infrastructure/server/)
   * [Partitions](./Setup:-Partitions)
   * [Production Setup](./Setup:-Deploy-on-production)
-  * [Staging / Production](./Setup:-Differences-between-staging-and-production)
+  * [Staging Setup](./Setup:-Differences-between-staging-and-production)
 * [Configuration](Config)
   - [Openhab](./Config:-Openhab)
   - [Weather forecast](./Config:-Weather-forecast)
