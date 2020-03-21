@@ -26,7 +26,7 @@ conf/sitemaps/     | Folder | All sitemap definitions
 conf/transform/    | Folder | All transformation files. If not used, create an empty directory.
 python/custom/     | Folder | Additional jython classes. If not used, create an empty directory.
 
-### Templates
+### Ansible templates
 
 The following ones are copied to the openhab installation. They are processed as ansible templates and contain configurations.
 
