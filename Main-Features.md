@@ -33,6 +33,8 @@ The [bookmark manager](https://apps.nextcloud.com/apps/bookmarks) provides a way
 
 ![Openhab](img/openhab_small.jpg "Openhab main screen")
 
+Details how to configure openhab can be found [here](./Config:-Openhab).
+
 ### Main responsive WebUI
 The WebUI is a web application where all services with an web interface are embedded.
 
