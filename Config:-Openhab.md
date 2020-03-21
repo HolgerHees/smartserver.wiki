@@ -44,3 +44,5 @@ A first starting point is always the [openhab documentation](https://www.openhab
 An example, how the structure should look, is the [custom repository](https://github.com/HolgerHees/openhab-config) used for the demo deployment. 
 
 For a real world use case you can also check [http://www.intranet-of-things.com/](http://www.intranet-of-things.com/)
+
+![Openhab](img/openhab_small.jpg "Openhab main screen")
