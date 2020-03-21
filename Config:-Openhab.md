@@ -2,7 +2,9 @@
 
 The configuration of openhab is outsourced to a external custom repository. That means you must create a git repository, e.g. at github.com and move all your openhab related configurations to that repository. After that, set the checkout url in the variable `vault_openhab_config_git` in the file `config/myserver/vault/vault.yml`.
 
-The files and directories are handled in two different ways. One type is referenced as symbolic links and the other ones are handles as ansible templates. 
+The files and directories inside this repository are handled in two different ways. 
+
+One type is referenced as symbolic links and can't contain ansible variables. This are mostly files which does not need any custom configuration like ip addresses, usernames or passwords. The other ones are handled as ansible templates and contain custom configurations.
 
 All of them are mandatory, also if they are empty.
 
@@ -26,7 +28,7 @@ python/custom/     | Folder | Additional jython classes. If not used, create an 
 
 ### Templates
 
-The following ones are copied to the openhab installation. They are processed as templates from ansible, which means that you can use ansible variables inside. This is useful to reference ip addresses or usernames and passwords from your vault file.
+The following ones are copied to the openhab installation. They are processed as ansible templates and contain configurations.
 
 Name                        | Type   | Description
 :---------------------------|:-------|:-----------
