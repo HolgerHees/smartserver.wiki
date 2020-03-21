@@ -101,6 +101,7 @@ There are also some helper tools to provide additional functionalities like
 - The "service watcher" to verify that all needed services are running and no one died
 - A script to check netdata for any alert and inform openhab about it
 - The picture of the day image fetcher, to fetch images from bing.com, for the webui
+- A [weather forecast](./Config:-Weather-forecast) script to fetch and archive forecast data
 - A [continues integration](./Roles:-Continuous-integration) service to verify your changes if they would break your setup
 - And a [update checker](./Roles:-Update-check) to keep all your software, running as containers or from github, up to date.
 
