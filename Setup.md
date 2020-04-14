@@ -1,4 +1,4 @@
-### How to start 
+## How to start 
 
 Install [Vagrant](https://www.vagrantup.com/) and [VirtualBox](https://www.virtualbox.org/) and that's all. The virtual machine needs at least 6GB of memory.
 
@@ -31,4 +31,6 @@ As everything is ready, open https://smartserver.test/ in your webbrower and log
 
 Maybe you have to accept the certificate for all individual subdomains separately, because they are selfsigned in the demo setup.
 
+### Start with your own configuration
 
+If you want to create your own setup, follow [how to create your own setup](./Setup:-Create)
