@@ -10,14 +10,14 @@ If you want to apply it to your production system, you have to do the following 
     2. On fedora run ```yum install git ansible python```
 3. Clone this deployment project with ```git clone https://github.com/HolgerHees/smartserver.git```
 4. Run ```cd smartserver``` to change into the `<projectfolder>`
-5. Copy your configuration folder into `<projectfolder>/config/myserver/`
-6. Configure your network with the same ip as defined in `<projectfolder>/config/myserver/env.yml` for the key `production_ip`
+5. Copy your configuration folder into `<projectfolder>/config/<myserver>/` where `<myserver>` is the name of your configuration
+6. Configure your network with the same ip as defined in `<projectfolder>/config/<myserver>/env.yml` for the key `production_ip`
 7. Mount the partitions from the [partition setup](./Setup:-Partitions). It is optional but recommended. If they not exists, `/dataDisk` and `/dataRaid` are created as normal folders.
 8. On Fedora, one additional step is needed. For details check [additional needed step on fedora](#additional-step-on-fedora)
 9. To start the deployment, run
 
 ```bash
-sudo ansible-playbook -i config/myserver/server.ini server.yml
+sudo ansible-playbook -i config/<myserver>/server.ini server.yml
 ```
 
 It will detect that it runs on a production system and installs services from this setup if necessary.
@@ -25,13 +25,13 @@ It will detect that it runs on a production system and installs services from th
 If you use an [encrypted vault folder](Usage-of-vault-sh), you have to run:
  
 ```bash
-sudo ansible-playbook -i config/myserver/server.ini --ask-vault-pass server.yml
+sudo ansible-playbook -i config/<myserver>/server.ini --ask-vault-pass server.yml
 ```
 
 If you want to apply only some ansible roles, you can restrict them by using the `--tags` parameter. e.g. to apply only the `nextcloud` role, run:
 
 ```bash
-sudo ansible-playbook -i config/myserver/server.ini --tags "nextcloud" --ask-vault-pass server.yml
+sudo ansible-playbook -i config/<myserver>/server.ini --tags "nextcloud" --ask-vault-pass server.yml
 ```
 
 The differences between the staging and the production setup are explained [here](./Setup:-Differences-between-staging-and-production)
@@ -41,7 +41,7 @@ The differences between the staging and the production setup are explained [here
 On fedora an additional step is needed before you can start. You have to activate cgroups in version 1 to get docker working properly. To do that just run
 
 ```bash
-sudo ansible-playbook -i config/myserver/server.ini utils/fedora.yml
+sudo ansible-playbook -i config/<myserver>/server.ini utils/fedora.yml
 ```
 
 this applies the needed changes and reboots the system. After a successful reboot you can continue with the deployment.
