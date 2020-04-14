@@ -2,7 +2,7 @@
 
 The [initial described deployment](Setup) is a staging deployment which runs in a virtual machine. 
 
-If you want to apply it to your production system, you have to do the following steps.
+If you want to deploy on your production system, you have to do the following steps.
 
 1. Install [opensuse 15.1](https://software.opensuse.org/distributions/leap/) or [fedora 31](https://getfedora.org/de/server/download/) 
 2. Install git and ansible on your production system
