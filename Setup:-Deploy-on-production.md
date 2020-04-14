@@ -9,8 +9,8 @@ If you want to apply it to your production system, you have to do the following 
    1. On opensuse run ```sudo zypper install git ansible python-xml```
    2. On fedora run ```sudo yum install git ansible python```
 3. Clone this deployment project by running ```git clone https://github.com/HolgerHees/smartserver.git```
-4. Type ```cd smartserver``` to change into the '*<projectfolder>*'
-5. Copy your configuration folder into `<projectfolder>/config/<myserver>`, where '*<myserver>*' is the name used in '*<projectfolder>/config/<myserver>/server.ini*'. You can use rsync on linux or [winscp](https://winscp.net/eng/download.php) on windows to copy this folder.
+4. Type ```cd smartserver``` to change into the \'*<projectfolder>*\'
+5. Copy your configuration folder into `<projectfolder>/config/<myserver>`, where \'*<myserver>*\' is the name used in \'*<projectfolder>/config/<myserver>/server.ini*\'. You can use rsync on linux or [winscp](https://winscp.net/eng/download.php) on windows to copy this folder.
 6. Configure your network with the same ip as defined in `<projectfolder>/config/<myserver>/env.yml` for the key `production_ip`
    1. On opensuse run ```sudo yast lan```
    2. On fedora open ```https://<fedora_server_ip>:9090/``` inside your web browser
