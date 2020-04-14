@@ -13,7 +13,7 @@ If you want to apply it to your production system, you have to do the following 
 5. Copy your configuration folder into `<projectfolder>/config/<myserver>`, where `<myserver>` is the name used in `<projectfolder>/config/<myserver>/server.ini`. You can use rsync on linux or [winscp](https://winscp.net/eng/download.php) on windows to copy this folder.
 6. Configure your network with the same ip as defined in `<projectfolder>/config/<myserver>/env.yml` for the key `production_ip`
    1. On opensuse run ```sudo yast lan```
-   2. On fedora open ```https://<current_server_ip>:9090/``` inside your web browser
+   2. On fedora open ```https://<fedora_server_ip>:9090/``` inside your web browser
 7. [OPTIONAL] Mount the partitions from the [partition setup](./Setup:-Partitions). If they not exists, `/dataDisk` and `/dataRaid` are created as normal folders.
 8. On Fedora, one additional step is needed. For details check [additional needed step on fedora](#additional-step-on-fedora)
 9. To start the deployment, run
