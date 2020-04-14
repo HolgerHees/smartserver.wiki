@@ -1,6 +1,6 @@
 ## The staging system has the following differences
 
-Based on detected the IP address and if it matches with `production_ip` or `staging_ip` from file `./config/<myserver>/env.yml`, the following differences compared with production are applied.
+Based on the detected IP address and if it match with `production_ip` or `staging_ip` from file `./config/<myserver>/env.yml`, the following differences compared with production are applied.
 
 1. Backup is imported if available
 2. `apache_ssl` is generating a self signed certificate instead of using the one from the folder `./config/myserver/vault/letsencrypt`
