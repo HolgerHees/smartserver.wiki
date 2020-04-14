@@ -4,13 +4,17 @@ The [initial described deployment](Setup) is a staging deployment which runs in 
 
 If you want to apply it to your production system, you have to do the following steps.
 
-1. Install git and ansible on your production system
-2. Clone this deployment project
-3. Copy your configuration folder into `<projectfolder>/config/myserver/`
-4. Configure your network with the same ip as defined in `<projectfolder>/config/myserver/env.yml` for the key `production_ip`
-5. Mount the partitions from the [partition setup](./Setup:-Partitions). It is optional but recommended. If they not exists, `/dataDisk` and `/dataRaid` are created as normal folders.
-6. On Fedora, one additional step is needed. For details check [additional needed step on fedora](#additional-step-on-fedora)
-7. To start the deployment, run
+1. Install [opensuse 15.1](https://software.opensuse.org/distributions/leap/) or [fedora 31](https://getfedora.org/de/server/download/) 
+2. Install git and ansible on your production system
+2.1. On opensuse run ```zypper install git ansible python-xml```
+2.2. On fedora run ```yum install git ansible python```
+3. Clone this deployment project with ```git clone https://github.com/HolgerHees/smartserver.git```
+4. Run ```cd smartserver``` to change into the `<projectfolder>`
+5. Copy your configuration folder into `<projectfolder>/config/myserver/`
+6. Configure your network with the same ip as defined in `<projectfolder>/config/myserver/env.yml` for the key `production_ip`
+7. Mount the partitions from the [partition setup](./Setup:-Partitions). It is optional but recommended. If they not exists, `/dataDisk` and `/dataRaid` are created as normal folders.
+8. On Fedora, one additional step is needed. For details check [additional needed step on fedora](#additional-step-on-fedora)
+9. To start the deployment, run
 
 ```bash
 sudo ansible-playbook -i config/myserver/server.ini server.yml
