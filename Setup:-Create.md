@@ -16,13 +16,11 @@ Additionally you can comment out any line inside the file `./config/<myserver>/r
 
 ### Deploy inside a virtual machine using vagrant
 
-To deploy inside a virtual, run:
+To deploy a staging setup inside a virtual machine, run:
 
 ```bash
 vagrant --config=<myserver> --os=suse up
 ```
-
-to start a deployment on a staging virtual machine running suse. 
 
 If you want to use fedora run:
 
@@ -32,6 +30,6 @@ vagrant --config=<myserver> --os=fedora up
 
 ### Deploy using ansible directly
 
-If you use hyper-v instead of virtualbox or you want to deploy with ansible directly, follow [how to deploy with ansible](./Setup:-Deploy-with-ansible)
+If you use hyper-v instead of virtualbox, you want to deploy with ansible directly or you want to deploy your production setup, follow [how to deploy with ansible](./Setup:-Deploy-with-ansible).
 
 A [explanation about all config files and options inside your config folder](Config) are described separately.
