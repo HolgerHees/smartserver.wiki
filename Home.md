@@ -2,7 +2,7 @@
 
 - [[Motivation]]
 - [[Main Features]]
-- [How to start and create your own setup](Setup)
+- [How to start](Setup)
   - [Recommended Hardware](http://www.intranet-of-things.com/smarthome/infrastructure/server/)
   - [Harddisk Partitions](./Setup:-Partitions)
   - [Create your own setup](./Setup:-Create)
