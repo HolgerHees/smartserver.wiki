@@ -31,4 +31,4 @@ vagrant --config=<myserver> --os=fedora up
 
 ### Deploy using ansible directly
 
-If you use hyper-v instead of virtualbox, you want to deploy with ansible directly or you want to deploy your production setup, follow [how to deploy with ansible](./Setup:-Deploy-with-ansible).
+If you use hyper-v instead of virtualbox, you want to deploy with ansible directly or you want to deploy your production setup, read [how to deploy with ansible](./Setup:-Deploy-with-ansible).
