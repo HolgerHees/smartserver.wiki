@@ -10,9 +10,7 @@ If you want to apply it to your production system, you have to do the following 
    2. On fedora run ```sudo yum install git ansible python```
 3. Clone this deployment project with ```git clone https://github.com/HolgerHees/smartserver.git```
 4. Run ```cd smartserver``` to change into the `<projectfolder>`
-5. Copy your configuration folder into `<projectfolder>/config/<myserver>`, where `<myserver>` is the name used in `<projectfolder>/config/<myserver>/server.ini`
-   1. To use sftp run ```rsync -avz ./<myserver> root@<current_server_ip>:<projectfolder>/config/<myserver>```
-   2. If your client is a windows PC you can use [winscp](https://winscp.net/eng/download.php)
+5. Copy your configuration folder into `<projectfolder>/config/<myserver>`, where `<myserver>` is the name used in `<projectfolder>/config/<myserver>/server.ini`. You can use rsync on linux or [winscp](https://winscp.net/eng/download.php) on windows to synchronize your deployment configuration.
 6. Configure your network with the same ip as defined in `<projectfolder>/config/<myserver>/env.yml` for the key `production_ip`
 7. Mount the partitions from the [partition setup](./Setup:-Partitions). It is optional but recommended. If they not exists, `/dataDisk` and `/dataRaid` are created as normal folders.
 8. On Fedora, one additional step is needed. For details check [additional needed step on fedora](#additional-step-on-fedora)
