@@ -10,7 +10,7 @@ If you want to apply it to your production system, you have to do the following 
     2. On fedora run ```yum install git ansible python```
 3. Clone this deployment project with ```git clone https://github.com/HolgerHees/smartserver.git```
 4. Run ```cd smartserver``` to change into the `<projectfolder>`
-5. Copy your configuration folder into `<projectfolder>/config/<myserver>` , where `<myserver>` is the name used in `<projectfolder>/config/<myserver>/server.ini`
+5. Copy your configuration folder into `<projectfolder>/config/<myserver>`, where `<myserver>` is the name used in `<projectfolder>/config/<myserver>/server.ini`
 6. Configure your network with the same ip as defined in `<projectfolder>/config/<myserver>/env.yml` for the key `production_ip`
 7. Mount the partitions from the [partition setup](./Setup:-Partitions). It is optional but recommended. If they not exists, `/dataDisk` and `/dataRaid` are created as normal folders.
 8. On Fedora, one additional step is needed. For details check [additional needed step on fedora](#additional-step-on-fedora)
