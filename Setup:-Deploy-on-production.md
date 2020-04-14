@@ -6,8 +6,8 @@ If you want to apply it to your production system, you have to do the following 
 
 1. Install [opensuse 15.1](https://software.opensuse.org/distributions/leap/) or [fedora 31](https://getfedora.org/de/server/download/) 
 2. Install git and ansible on your production system
-  1. On opensuse run ```zypper install git ansible python-xml```
-  2. On fedora run ```yum install git ansible python```
+    1. On opensuse run ```zypper install git ansible python-xml```
+    2. On fedora run ```yum install git ansible python```
 3. Clone this deployment project with ```git clone https://github.com/HolgerHees/smartserver.git```
 4. Run ```cd smartserver``` to change into the `<projectfolder>`
 5. Copy your configuration folder into `<projectfolder>/config/myserver/`
