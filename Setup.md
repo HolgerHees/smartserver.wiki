@@ -33,4 +33,4 @@ Maybe you have to accept the certificate for all individual subdomains separatel
 
 ### Start with your own configuration
 
-If you want to create your own setup, follow [how to create your own setup](./Setup:-Create)
+If you want to create your own setup, continue with reading [how to create your own setup](./Setup:-Create)
