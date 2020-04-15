@@ -5,7 +5,7 @@ The [initial described deployment](Setup) is a staging deployment using vagrant,
 If you want to use ansible directly or to deploy on your production system, you have to do the following steps.
 
 1. Install [opensuse 15.1](https://software.opensuse.org/distributions/leap/) or [fedora 31](https://getfedora.org/de/server/download/) 
-2. Install git and ansible on your production system
+2. Install git and ansible
    1. On opensuse run ```sudo zypper install git ansible python-xml```
    2. On fedora run ```sudo yum install git ansible python```
 3. Clone this deployment project by running ```git clone https://github.com/HolgerHees/smartserver.git```
