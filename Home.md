@@ -3,11 +3,11 @@
 - [[Motivation]]
 - [[Main Features]]
 - [How to start](Setup)
-  - [Recommended Hardware](http://www.intranet-of-things.com/smarthome/infrastructure/server/)
-  - [Harddisk Partitions](./Setup:-Partitions)
   - [Create your own setup](./Setup:-Create)
   - [Deploy with ansible](./Setup:-Deploy-with-ansible)
   - [Differences between staging and production](./Setup:-Differences-between-staging-and-production)
+  - [Recommended Hardware](http://www.intranet-of-things.com/smarthome/infrastructure/server/)
+  - [Harddisk Partitions](./Setup:-Partitions)
 - [Configuration](Config)
   - [Customize openhab](./Config:-Openhab)
   - [Weather forecast](./Config:-Weather-forecast)

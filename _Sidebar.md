@@ -2,14 +2,14 @@
 * [[Motivation]]
 * [[Main Features]]
 * [How to start](Setup)
-  * [Hardware](http://www.intranet-of-things.com/smarthome/infrastructure/server/)
-  * [Partitions](./Setup:-Partitions)
-  - [Your own setup](./Setup:-Create)
+  * [Your own setup](./Setup:-Create)
   * [Use ansible](./Setup:-Deploy-with-ansible)
   * [Staging](./Setup:-Differences-between-staging-and-production)
+  * [Hardware](http://www.intranet-of-things.com/smarthome/infrastructure/server/)
+  * [Partitions](./Setup:-Partitions)
 * [Configuration](Config)
-  - [Openhab](./Config:-Openhab)
-  - [Weather forecast](./Config:-Weather-forecast)
+  * [Openhab](./Config:-Openhab)
+  * [Weather forecast](./Config:-Weather-forecast)
 * Examples
   * [Custom ansible roles](./HowTo:-Ansible-roles)
   * [Register a menu entry](./HowTo:-Menu-entries)
