@@ -1,0 +1,29 @@
+## Needed config modifications
+
+You need to apply some changes to your configs if you pull and update your repository after the following dates
+
+### 2020.04.24
+
+In the file "env.yml" add below the line starting with "server_domain" the following lines
+```
+
+public_server_domain:             "public.{{server_domain}}" # should be reachable from outside. e.g. (your dyndns domain)
+```
+
+In the file "vault.yml" add above the line starting with "vault_vpn_mobile_pass" the following lines
+```
+# used in generic optional role 'wireguard_roadwarrior'
+vault_vpn_roadwarrior_internal_port: "51820" # the port, used on your server
+vault_vpn_roadwarrior_public_port: "51820" # the public port, reachable from outside. (e.g. forwarded port on your dsl router)
+
+# used in generic optional role 'openvpn_mobile'
+```
+
+In the file "vault.yml" remove the following lines
+```
+vault_vpn_mobile_public_domain: "public.{{server_domain}}"
+```
+and
+```
+vault_server_alexa_domain: "public.{{server_domain}}"
+``` 
