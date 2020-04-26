@@ -19,9 +19,9 @@ roles              | | Folder where all your custom features are stored
 roles/apache_proxy | [example](https://github.com/HolgerHees/smartserver/tree/master/config/demo/roles/apache_proxy) | Example feature which shows how to include external devices with apache proxies. To know more about custom features, check [how to create custom ansible roles](./HowTo:-Ansible-roles).
 vault              | | Folder which contains encrypted [vault files](./HowTo:-Usage-of-vault-sh)
 vault/vault.yml    | [example](https://github.com/HolgerHees/smartserver/blob/master/config/demo/vault/vault.yml) | Encrypted vault file with all used usernames and passwords
-vault/easy-rsa     | | Encrypted easyrsa certificates for `openvpn_mobile`. To know more about, check [how to create certificates](./HowTo:-Certificates). 
-vault/letsencrypt  | | Encrypted letsencrypt certificates for `apache_ssl`. To know more about, check [how to create certificates](./HowTo:-Certificates). 
-vault/openvpn      | | Encrypted shared key for `openvpn_cloud`. To know more about, check [how to create certificates](./HowTo:-Certificates). 
+vault/easy-rsa     | | Encrypted easyrsa certificates for `openvpn_mobile`. To know more about, check [how to create certificates](./HowTo:-Key-backup). 
+vault/letsencrypt  | | Encrypted letsencrypt certificates for `apache_ssl`. To know more about, check [how to create certificates](./HowTo:-Key-backup). 
+vault/openvpn      | | Encrypted shared key for `openvpn_cloud`. To know more about, check [how to create certificates](./HowTo:-Key-backup). 
 
 ### Special optional variables
 
