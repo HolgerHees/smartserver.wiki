@@ -95,7 +95,7 @@ If you are at home in your private wlan, you are talking directly to our dns ser
 With this way, you can use all apps (openhab, nextcloud, news reader, camera viewer, keepass etc.) from everywhere, regardless if you are at home or away. The only thing you have to do, if you are away, is clicking on a vpn button before you use the app. In your private network at home they work without the need of pressing the vpn button first.
 
 ### VPN based private cloud between 2 identical smart servers
-[This cloud configurations](./Config:-Cloud) spans a vpn mesh between several servers. Currently I run it on my server and a similar server from a friend. Each of us is providing backup space for the other one. This is used for an additional userdata backup, spatially separated and encrypted with my other project [cloudsync](https://github.com/HolgerHees/cloudsync) (is also part of this deployment). The first userdata "backup" of my raid setup.
+This [cloud configurations](./Config:-Cloud) spans a vpn mesh between several servers. Currently I run it on my server and a similar server from a friend. Each of us is providing backup space for the other one. This is used for an additional userdata backup, spatially separated and encrypted with my other project [cloudsync](https://github.com/HolgerHees/cloudsync) (is also part of this deployment). The first userdata "backup" of my raid setup.
 
 ### Helper script and tools
 There are also some helper tools to provide additional functionalities like
