@@ -12,7 +12,7 @@ public_server_domain:             "public.{{server_domain}}" # should be reachab
 
 In the file `vault.yml` add above the line starting with "vault_vpn_mobile_pass:" the following lines
 ```
-# used in generic optional role 'wireguard_roadwarrior'
+# used in generic optional role 'wireguard_mobile'
 vault_wireguard_mobile_internal_port: "51820" # the port, used on your server
 vault_wireguard_mobile_public_port: "51820" # the public port, reachable from outside. (e.g. forwarded port on your dsl router)
 
