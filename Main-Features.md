@@ -86,13 +86,13 @@ There are 2 main reasons for it. The first one is the much easier configuration 
 All container images are either direct images from official docker hub repositories or are created during the deployment where the Dockerfile is using an official image. Means there is no image used from any untrusted source.
 
 ### Seamless DNS resolving between public VPN and private WLAN
-After the security hole in nextcloud, I decided to close all public ports. The only way to reach the system from outside is through a vpn connection. 
+After the security hole in nextcloud, I decided to close all public ports. The only way to reach the system from outside is through a [vpn connection](./Config:-Vpn). 
 
 When the connection is applied, all dns request are going thrue the vpn and are answered by our private dns server (which is part of this deployment). All other traffic is not redirected to prevent that normal internet traffic is slowing down. Our dns server is forwarding everything to public dns servers except requests for our private server. They are resolved to our internal IP which is available thrue the vpn too.
 
 If you are at home in your private wlan, you are talking directly to our dns server and he resolve directly to the private ip address in your network.
 
-With this way, you can use all apps (openhab, nextcloud, news reader, camera viewer, keepass etc.) from everywhere, regardless if you are at home or away. The only thing you have to do, if you are away, is clicking on a openvpn button before you use the app. In your private network at home they work without the need of pressing the vpn button first.
+With this way, you can use all apps (openhab, nextcloud, news reader, camera viewer, keepass etc.) from everywhere, regardless if you are at home or away. The only thing you have to do, if you are away, is clicking on a vpn button before you use the app. In your private network at home they work without the need of pressing the vpn button first.
 
 ### VPN based private cloud between 2 identical smart servers
 This vpn is a connection between my server and a similar server from a friend. Each of us is providing backup space for the other one. This is used for an additional userdata backup, spatially separated and encrypted with my other project [cloudsync](https://github.com/HolgerHees/cloudsync) (is also part of this deployment). The first userdata "backup" of my raid setup.
