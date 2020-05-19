@@ -2,6 +2,18 @@
 
 You need to apply some changes to your configs if you pull and update your repository after the following dates
 
+### 2020.05.19
+
+on suse run
+```
+zypper rm bind yast2-dns-server
+```
+
+on fedora run
+```
+yum remove bind
+```
+
 ### 2020.04.24
 
 In the file `env.yml` add below the line starting with "server_domain:" the following lines
