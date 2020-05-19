@@ -18,7 +18,7 @@ yum remove bind
 
 ### 2020.04.24
 
-After some cleanups, refactorings and simplifications, some variables are renamed, added or removed.
+After a lot of cleanups, refactorings and simplifications, some variables are renamed, added or removed.
 
 In the file `env.yml` add below the line starting with "server_domain:" the following lines
 ```
