@@ -4,16 +4,16 @@ You need to apply some changes to your configs if you pull and update your repos
 
 ### 2020.05.19
 
-As the dns server is now running in a container you have to remove the host based dns setup.
+As the dns server and samba are now running in a container you have to remove the host based setup.
 
 On suse run
 ```
-zypper rm bind yast2-dns-server
+zypper rm bind yast2-dns-server samba
 ```
 
 On fedora run
 ```
-yum remove bind
+yum remove bind samba
 ```
 
 ### 2020.04.24
