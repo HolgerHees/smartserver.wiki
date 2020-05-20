@@ -29,7 +29,11 @@ If the deployment is done, add the folowing entries to your host file.
 
 As everything is ready, open https://smartserver.test/ in your webbrower and login with username "testuser" and password "test".
 
-Maybe you have to accept the certificate for all individual subdomains separately, because they are selfsigned in the demo setup.
+### Accepting self signed certificates
+
+To get everything working, you have to accept the certificate for all individual subdomains separately, because they are selfsigned in the demo setup. The problem there is, that it is not possible to accept the certificates for all subdomains from inside the webui. The webui is using iframes and the browser does not allow accepting certificates inside an iframe.
+
+So you have to open each individual subdomain directly in your browser and accept it there.
 
 ### Start with your own configuration
 
