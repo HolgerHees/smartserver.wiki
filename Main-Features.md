@@ -79,7 +79,7 @@ For the server monitoring [netdata](https://www.netdata.cloud/) is used. It is a
 [grafana](https://grafana.com/) is use together with [influxdb](https://www.influxdata.com/products/influxdb-overview/) as a central chart/diagram service. Its visualizing values from netdata and all values from openhab in a beautiful way. Later this diagrams are integrated in openhab.
 
 ### Containerized environment
-A lot of services, like apache, php, elasticsearch, kibana, grafana, influxdb, mariadb (mysql), mosquitto, redis, vsftp and onlyoffice are running as containers. 
+A lot of services, like apache, php, elasticsearch, kibana, grafana, influxdb, mariadb (mysql), mosquitto, redis, samba, vsftp, vpn, cloud, named (dns) and onlyoffice are running as containers. 
 
 There are 2 main reasons for it. The first one is the much easier configuration and deployment. You must not take care about any distribution specific behavior. All container images are running unchanged on any linux distribution. The second reason is the security aspect. Specially for the ftp server which are needed by some outdoor cameras to upload their images.
 
