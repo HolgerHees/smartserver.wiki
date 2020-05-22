@@ -12,7 +12,7 @@
   - [Customize openhab](./Config:-Openhab)
   - [Weather forecast](./Config:-Weather-forecast)
   - [VPN](./Config:-Vpn)
-  - [Cloud](./Config:-Cloud)
+  - [Cloud mesh](./Config:-Cloud)
 - Examples & HowTo's
   - [Add your own feature /device as an ansible role](./HowTo:-Ansible-roles)
   - [Register a menu entry in the webui](./HowTo:-Menu-entries)

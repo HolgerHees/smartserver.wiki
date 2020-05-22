@@ -11,7 +11,7 @@
   * [Openhab](./Config:-Openhab)
   * [Weather forecast](./Config:-Weather-forecast)
   * [VPN](./Config:-Vpn)
-  * [Cloud](./Config:-Cloud)
+  * [Cloud mesh](./Config:-Cloud)
 * Examples
   * [Custom ansible roles](./HowTo:-Ansible-roles)
   * [Register a menu entry](./HowTo:-Menu-entries)
