@@ -2,6 +2,20 @@
 
 You need to apply some changes to your configs if you pull and update your repository after the following dates
 
+### 2020.05.25
+
+As the smtp server is now running in a container you have to remove the host based setup.
+
+On suse run
+```
+zypper rm  postfix cyrus-sasl cyrus-sasl-plain
+```
+
+On fedora run
+```
+yum remove postfix cyrus-sasl cyrus-sasl-plain
+```
+
 ### 2020.05.19
 
 As the dns server and samba are now running in a container you have to remove the host based setup.
