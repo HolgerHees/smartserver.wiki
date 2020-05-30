@@ -2,6 +2,17 @@
 
 You need to apply some changes to your configs if you pull and update your repository after the following dates
 
+### 2020.05.30
+
+After letsencrypt is automated, you have to add an additional variable.
+
+In the file `vault.yml` add below the variable "userdata" the following lines
+```
+
+# selfsigned, letsencrypt
+vault_ssl_certificate: "selfsigned"
+```
+
 ### 2020.05.25
 
 As the smtp server is now running in a container you have to remove the host based setup.
