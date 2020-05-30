@@ -8,7 +8,6 @@ After letsencrypt is automated, you have to add an additional variable.
 
 In the file `vault.yml` add below the variable "userdata" the following lines
 ```
-
 # selfsigned, letsencrypt
 vault_ssl_certificate: "selfsigned"
 ```
