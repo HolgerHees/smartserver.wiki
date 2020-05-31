@@ -15,6 +15,7 @@ To make them part of your deployment config, copy all files to your 'vault' fold
 # - 'config/myserver/vault_backup/easy-rsa/'
 # - 'config/myserver/vault_backup/openvpn/'
 # - 'config/myserver/vault_backup/wireguard_mobile/'
+# - 'config/myserver/vault_backup/wireguard_cloud/'
 ansible-playbook -i config/myserver/server.ini utils/backup_keys.yml
 
 # copied all files to your vault folder.
