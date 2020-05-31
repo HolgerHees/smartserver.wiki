@@ -17,7 +17,7 @@
   * [Register a menu entry](./HowTo:-Menu-entries)
   * [Register a subdomain](./HowTo:-Subdomains)
   * [Encrypted vault folder](./HowTo:-Usage-of-vault-sh)
-  * [Keys & Certificates](./HowTo:-Key-backup)
+  * [Keys & Certificates](./HowTo:-Key-certificates)
 * Special Roles
     * [Continuous integration](./Roles:-Continuous-integration)
     * [Update checker](./Roles:-Update-check)

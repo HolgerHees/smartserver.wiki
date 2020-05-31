@@ -18,7 +18,7 @@
   - [Register a menu entry in the webui](./HowTo:-Menu-entries)
   - [Register a subdomain](./HowTo:-Subdomains)
   - [Encrypt the vault folder](./HowTo:-Usage-of-vault-sh)
-  - [Keys & Certificates](./HowTo:-Key-backup)
+  - [Keys & Certificates](./HowTo:-Key-certificates)
 - Special Ansible Roles
     - [Continuous integration](./Roles:-Continuous-integration)
     - [Update checker](./Roles:-Update-check)
