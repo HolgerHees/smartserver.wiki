@@ -2,11 +2,20 @@
 
 You need to apply some changes to your configs if you pull and update your repository after the following dates
 
+### 2020.05.31
+
+After some cleanups, you can remove the following line in file `env.yml`
+```
+public_server_domain: "public.{{server_domain}}"
+```
+
+Double check that you are not using it in your `vault.yml` file.
+
 ### 2020.05.30
 
 After letsencrypt is automated, you have to add an additional variable.
 
-In the file `vault.yml` add below the variable "userdata" the following lines
+In the file `vault.yml` add the following lines
 ```
 # selfsigned, letsencrypt
 vault_ssl_certificate: "selfsigned"
@@ -44,13 +53,13 @@ yum remove bind samba
 
 After a lot of cleanups, refactorings and simplifications, some variables are renamed, added or removed.
 
-In the file `env.yml` add below the line starting with "server_domain:" the following lines
+In the file `env.yml` add the following lines
 ```
 
 public_server_domain:             "public.{{server_domain}}" # should be reachable from outside. e.g. (your dyndns domain)
 ```
 
-In the file `vault.yml` add above the line starting with "vault_vpn_mobile_pass:" the following lines
+In the file `vault.yml` add the following lines
 ```
 # used in generic optional role 'wireguard_mobile'
 vault_wireguard_mobile_internal_port: "51820" # the port, used on your server
