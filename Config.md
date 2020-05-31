@@ -19,10 +19,10 @@ roles              | | Folder where all your custom features are stored
 roles/apache_proxy | [example](https://github.com/HolgerHees/smartserver/tree/master/config/demo/roles/apache_proxy) | Example feature which shows how to include external devices with apache proxies. To know more about custom features, check [how to create custom ansible roles](./HowTo:-Ansible-roles).
 vault              | | Folder which contains encrypted [vault files](./HowTo:-Usage-of-vault-sh)
 vault/vault.yml    | [example](https://github.com/HolgerHees/smartserver/blob/master/config/demo/vault/vault.yml) | Encrypted vault file with all used usernames and passwords
-vault/easy-rsa     | | Encrypted easyrsa certificates for `openvpn_mobile`. To know more about, check [how to create certificates](./HowTo:-Key-certificates). 
-vault/openvpn      | | Encrypted shared key for `openvpn_cloud`. To know more about, check [how to create certificates](./HowTo:-Key-certificates). 
-vault/wireguard_mobile | | Encrypted shared key for `wireguard_mobile`. To know more about, check [how to create certificates](./HowTo:-Key-certificates). 
-vault/wireguard_cloud | | Encrypted shared key for `wireguard_cloud`. To know more about, check [how to create certificates](./HowTo:-Key-certificates). 
+vault/easy-rsa     | | Encrypted easyrsa certificates for `openvpn_mobile`. To know more about, check [how to create certificates](./Config:-Key-certificates). 
+vault/openvpn      | | Encrypted shared key for `openvpn_cloud`. To know more about, check [how to create certificates](./Config:-Key-certificates). 
+vault/wireguard_mobile | | Encrypted shared key for `wireguard_mobile`. To know more about, check [how to create certificates](./Config:-Key-certificates). 
+vault/wireguard_cloud | | Encrypted shared key for `wireguard_cloud`. To know more about, check [how to create certificates](./Config:-Key-certificates). 
 
 ### Special optional variables
 
