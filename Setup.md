@@ -27,7 +27,7 @@ If the deployment is done, add the folowing entries to your host file.
 192.168.1.50    ba.smartserver.test
 ```
 
-As everything is ready, open https://smartserver.test/ in your webbrower and login with username "testuser1" and password "test".
+As everything is ready, open https://smartserver.test/ in your webbrower and login with username "testuser1" and password "test12345".
 
 ### Accepting self signed certificates
 
