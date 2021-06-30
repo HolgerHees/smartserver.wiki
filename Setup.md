@@ -8,13 +8,19 @@ For an [opensuse](https://www.opensuse.org/) based demo setup, run:
 vagrant --config=demo --os=suse up
 ```
 
-Or if you want to try a beta version of an [fedora](https://getfedora.org/) based demo setup, run:
+For an [fedora](https://getfedora.org/) based demo setup, run:
 
 ```bash
 vagrant --config=demo --os=fedora up
 ```
 
-If the deployment is done, add the folowing entries to your host file.
+Or for an [ubuntu](https://ubuntu.com/) based demo setup, run:
+
+```bash
+vagrant --config=demo --os=ubuntu up
+```
+
+If the deployment is done, add the following entries to your host file.
 
 ```bash
 192.168.1.50    smartserver.test
