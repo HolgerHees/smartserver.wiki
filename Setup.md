@@ -8,26 +8,56 @@ For an [opensuse](https://www.opensuse.org/) based demo setup, run:
 vagrant --config=demo --os=suse up
 ```
 
-Or if you want to try a beta version of an [fedora](https://getfedora.org/) based demo setup, run:
+For an [fedora](https://getfedora.org/) based demo setup, run:
 
 ```bash
 vagrant --config=demo --os=fedora up
 ```
 
-If the deployment is done, add the folowing entries to your host file.
+Or for an [ubuntu](https://ubuntu.com/) based demo setup, run:
 
 ```bash
-192.168.1.50    smartserver.test
-192.168.1.50    nextcloud.smartserver.test
-192.168.1.50    onlyoffice.smartserver.test
-192.168.1.50    kibana.smartserver.test
-192.168.1.50    openhab.smartserver.test
-192.168.1.50    netdata.smartserver.test
-192.168.1.50    grafana.smartserver.test
-192.168.1.50    ba.smartserver.test
+vagrant --config=demo --os=ubuntu up
 ```
 
-As everything is ready, open https://smartserver.test/ in your webbrower and login with username "testuser1" and password "test".
+If the deployment is done, add the following entries to your host file.
+
+```bash
+192.168.56.50   smartserver.test
+192.168.56.50   alertmanager.smartserver.test
+192.168.56.50   grafana.smartserver.test
+192.168.56.50   influxdb.smartserver.test
+192.168.56.50   netdata.smartserver.test
+192.168.56.50   nextcloud.smartserver.test
+192.168.56.50   onlyoffice.smartserver.test
+192.168.56.50   openhab.smartserver.test
+192.168.56.50   prometheus.smartserver.test
+```
+
+As everything is ready, open https://smartserver.test/ in your webbrower and login with the following credentials
+
+User with admin privileges: 
+
+* username: testuser1
+* password: test12345
+
+User with default privileges, e.g. for your family members
+
+* username: testuser2
+* password: test12345
+
+The third user can only use service like samba, but can't login into the webui
+
+* username: testuser3
+* password: test12345
+
+For an ssh login run
+
+```bash
+ssh root@127.0.0.1 -p 2222
+```
+
+There is no password needed, because vagrant installed a key based authentication during deployment.
 
 ### Accepting self signed certificates
 
