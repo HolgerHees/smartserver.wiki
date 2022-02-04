@@ -46,7 +46,7 @@ User with default privileges, e.g. for your family members
 * username: testuser2
 * password: test12345
 
-The third user can only use service like samba, but can't login into the webui
+The third user can only use services like samba, but can't login into the webui
 
 * username: testuser3
 * password: test12345
