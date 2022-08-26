@@ -28,11 +28,11 @@ If you want to deploy a remote machine, you have to modify the ip to your produc
 
 Additionally you can comment out any line inside the file `./config/<myserver>/roles.yml`. They are examples of the demo setup and show how include or add additional features.
 
-Now you should have two folders inside ./config. First, the original demo folder and secondly the new <myserver> folder.
+Now you should have two folders inside ./config. First, the original `./config/demo` folder and secondly the new `./config/<myserver>` folder.
 
 ### Deploy on your production server
 
-To run a local deployment directly on your production server you have to clone the smartserver git project there too and copy your config folder to your production machine. After that please follow [how to deploy with ansible](./Setup:-Deploy-with-ansible).
+To run a local deployment directly on your production server you have to clone the smartserver git project there too and copy your `./config/<myserver>` folder to your production machine. After that please follow [how to deploy with ansible](./Setup:-Deploy-with-ansible).
 
 Alternative you can also start a remote deployment. This is not recommended, because it is much slower.
 
