@@ -8,10 +8,10 @@ For an [opensuse](https://www.opensuse.org/) based demo setup, run:
 vagrant --config=demo --os=suse up
 ```
 
-For an [fedora](https://getfedora.org/) based demo setup, run:
+For an [almalinux (rhel)](https://almalinux.org) based demo setup, run:
 
 ```bash
-vagrant --config=demo --os=fedora up
+vagrant --config=demo --os=alma up
 ```
 
 Or for an [ubuntu](https://ubuntu.com/) based demo setup, run:

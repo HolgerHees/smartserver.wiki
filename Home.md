@@ -22,6 +22,5 @@
 - Special Ansible Roles
     - [Continuous integration](./Roles:-Continuous-integration)
     - [Update checker](./Roles:-Update-check)
-- [Updates](Updates)
 
 If you miss a topic feel free to [write an issues](https://github.com/HolgerHees/smartserver/issues/new).

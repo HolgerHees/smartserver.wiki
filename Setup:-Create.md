@@ -46,8 +46,14 @@ To deploy a staging setup inside a virtual machine, run:
 vagrant --config=<myserver> --os=suse up
 ```
 
-If you want to use fedora run:
+If you want to use almalinux (rhel) run:
 
 ```bash
-vagrant --config=<myserver> --os=fedora up
+vagrant --config=<myserver> --os=alma up
+```
+
+If you want to use ubuntu run:
+
+```bash
+vagrant --config=<myserver> --os=ubuntu up
 ```

@@ -1,6 +1,6 @@
 ## Check for available software updates
 
-Each operating system has its own way to check for updated software versions. On suse you call "zypper dup" or on fedora you call "dnf upgrade".
+Each operating system has its own way to check for updated software versions. On suse you call "zypper dup" or on almalinux (rhel) you call "dnf upgrade".
 
 But whats happen with docker containers and installed software from github repositories.
 

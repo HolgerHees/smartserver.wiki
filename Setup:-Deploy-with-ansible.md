@@ -4,19 +4,17 @@ The [initial described deployment](Setup) is a staging deployment using vagrant,
 
 If you want to use ansible directly or to deploy on your production system, you have to do the following steps.
 
-1. Install [opensuse](https://software.opensuse.org/distributions/leap/) or [fedora](https://getfedora.org/de/server/download/)
+1. Install [opensuse](https://software.opensuse.org/distributions/leap/) , [almalinux (rhel)](https://mirrors.almalinux.org/isos.html) and [ubuntu](https://ubuntu.com/download/server)
 2. Install git and ansible
-   1. On opensuse run ```sudo zypper install git python3-netaddr```
-   2. On fedora run ```sudo yum install git python python3-netaddr```
-   3. On both systems run ```pip install ansible==2.10.7```
+   1. On opensuse run ```sudo zypper install git python3-netaddr python3-pip system-user-nobody```
+   2. On almalinux (rhel) run ```sudo yum install git python python3-netaddr python3-pip```
+   2. On ubuntu run ```sudo yum install git python3-netaddr python3-pip```
+   3. On all systems run ```pip install ansible==2.10.7```
 3. Clone this deployment project by running ```git clone https://github.com/HolgerHees/smartserver.git```
 4. Type ```cd smartserver``` to change into the `<projectfolder>`
 5. Copy your configuration folder into `<projectfolder>/config/<myserver>`, where `<myserver>` is the name used in `<projectfolder>/config/<myserver>/server.ini`. You can use rsync on linux or [winscp](https://winscp.net/eng/download.php) on windows to copy this folder.
 6. Configure your network with the same ip as defined in `<projectfolder>/config/<myserver>/env.yml` for the key `production_ip` or `staging_ip`
-   1. On opensuse run ```sudo yast lan```
-   2. On fedora open ```https://<fedora_server_ip>:9090/``` inside your web browser
 7. [OPTIONAL] Mount the partitions from the [partition setup](./Setup:-Partitions). If they not exists, `/dataDisk` and `/dataRaid` are created as normal folders.
-8. On Fedora, one additional step is needed. For details check [additional needed step on fedora](#additional-step-on-fedora)
 9. To start the deployment, run
 
 ```bash
@@ -38,13 +36,3 @@ sudo ansible-playbook -i config/<myserver>/server.ini --tags "nextcloud" --ask-v
 ```
 
 The differences between the staging and the production setup are explained [here](./Setup:-Differences-between-staging-and-production)
-
-### Additional step on fedora
-
-On fedora an additional step is needed before you can start. You have to activate cgroups in version 1 to get docker working properly. To do that just run
-
-```bash
-sudo ansible-playbook -i config/<myserver>/server.ini utils/fedora.yml
-```
-
-this applies the needed changes and reboots the system. After a successful reboot you can continue with the deployment.
