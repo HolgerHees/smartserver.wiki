@@ -80,6 +80,7 @@ For the server monitoring [netdata](https://www.netdata.cloud/) is used. It is a
 A lot of services are running as containers.
 
 ![Techstack](img/techstack_small.jpg "Techstack")
+For details check https://github.com/HolgerHees/smartserver/blob/master/doc/techstack.jpg
 
 There are 3 main reasons for it. 
 
