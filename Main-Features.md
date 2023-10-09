@@ -2,7 +2,7 @@
 
 - [Nextcloud and libreoffice for your content cloud](#nextcloud-and-libreoffice-for-your-content-cloud)
 - [OpenHAB as a central smarthome broker](#openhab-as-a-central-smarthome-broker)
-- [Central logging with fluentd, elasticsearch, kibana and elastalert](#central-logging-with-fluentd-elasticsearch-kibana-and-elastalert)
+- [Central logging with fluentd, loki and grafana](#central-logging-with-fluentd-loki-and-grafana)
 - [Servermonitoring with netdata](#servermonitoring-with-netdata)
 - [Grafana and InfluxDB for visualisation](#grafana-and-influxdb-for-visualisation)
 - [Containerized environment](#containerized-environment)
