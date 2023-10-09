@@ -27,11 +27,13 @@ If the deployment is done, add the following entries to your host file.
 192.168.56.50   alertmanager.smartserver.test
 192.168.56.50   grafana.smartserver.test
 192.168.56.50   influxdb.smartserver.test
+192.168.56.50   librenms.smartserver.test
+192.168.56.50   libreoffice.smartserver.test
 192.168.56.50   netdata.smartserver.test
 192.168.56.50   nextcloud.smartserver.test
-192.168.56.50   onlyoffice.smartserver.test
 192.168.56.50   openhab.smartserver.test
 192.168.56.50   prometheus.smartserver.test
+192.168.56.50   speedtest.smartserver.test
 ```
 
 As everything is ready, open https://smartserver.test/ in your webbrower and login with the following credentials
@@ -66,6 +68,19 @@ To get everything working, you have to accept the certificate for all individual
 The problem there is, that it is not possible to accept the certificates for all subdomains from inside the webui. The webui is using iframes and the browser does not allow accepting certificates inside an iframe.
 
 So you have to open each individual subdomain directly in your browser and accept it there.
+
+* https://smartserver.test
+* https://alertmanager.smartserver.test
+* https://grafana.smartserver.test
+* https://influxdb.smartserver.test
+* https://librenms.smartserver.test
+* https://libreoffice.smartserver.test
+* https://netdata.smartserver.test
+* https://nextcloud.smartserver.test
+* https://openhab.smartserver.test
+* https://prometheus.smartserver.test
+* https://speedtest.smartserver.test
+
 
 ### Start with your own configuration
 
