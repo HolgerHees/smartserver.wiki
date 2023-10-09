@@ -66,7 +66,7 @@ The central logging setup is a way to solve all of that problems.
 
 1. [fluentd](https://www.fluentd.org/) is collecting all log messages and convert it to a generic format. For every deployed service I wrote a config to explain fluentd where and how to read this log messages. At the end fluentd is storing it inside elasticsearch to make it available in a central datastore.
 
-2. [logging](https://grafana.com/oss/loki/) is used, as I mentioned, as a central datastore for all log messages. It provides a REST api which makes it possible to query your log files from any custom service like I do inside openhab.
+2. [loki](https://grafana.com/oss/loki/) is used, as I mentioned, as a central datastore for all log messages. It provides a REST api which makes it possible to query your log files from any custom service like I do inside openhab.
 
 3. [grafana](https://grafana.com/) is used as the visualization part, to make it possible to check your logs in a comfortable way. You can also search for specific messages or export them.
 
