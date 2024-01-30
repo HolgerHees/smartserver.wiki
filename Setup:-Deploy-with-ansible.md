@@ -5,11 +5,11 @@ The [initial described deployment](Setup) is a staging deployment using vagrant,
 If you want to use ansible directly or to deploy on your production system, you have to do the following steps.
 
 1. Install [opensuse](https://software.opensuse.org/distributions/leap/) , [almalinux (rhel)](https://mirrors.almalinux.org/isos.html) and [ubuntu](https://ubuntu.com/download/server)
-2. Install git and ansible
+2. Install git and ansible (version >=4.10.0 which includes ansible-core version 2.11.12)
    1. On opensuse run ```sudo zypper install git python3-netaddr python3-pip system-user-nobody```
    2. On almalinux (rhel) run ```sudo yum install git python python3-netaddr python3-pip```
    2. On ubuntu run ```sudo yum install git python3-netaddr python3-pip```
-   3. On all systems run ```pip install ansible==2.10.7```
+   3. On all systems run ```pip install ansible==4.10.0```
 3. Clone this deployment project by running ```git clone https://github.com/HolgerHees/smartserver.git```
 4. Type ```cd smartserver``` to change into the `<projectfolder>`
 5. Copy your configuration folder into `<projectfolder>/config/<myserver>`, where `<myserver>` is the name used in `<projectfolder>/config/<myserver>/server.ini`. You can use rsync on linux or [winscp](https://winscp.net/eng/download.php) on windows to copy this folder.
