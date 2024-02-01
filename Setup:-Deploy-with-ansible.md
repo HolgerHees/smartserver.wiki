@@ -14,7 +14,7 @@ If you want to use ansible directly or to deploy on your production system, you 
 4. Type ```cd smartserver``` to change into the `<projectfolder>`
 5. Copy your configuration folder into `<projectfolder>/config/<myserver>`, where `<myserver>` is the name used in `<projectfolder>/config/<myserver>/server.ini`. You can use rsync on linux or [winscp](https://winscp.net/eng/download.php) on windows to copy this folder.
 6. Configure your network with the same ip as defined in `<projectfolder>/config/<myserver>/env.yml` for the key `production_ip` or `staging_ip`
-7. [OPTIONAL] Mount the partitions from the [partition setup](./Setup:-Partitions). If they not exists, `/dataDisk` and `/dataRaid` are created as normal folders.
+7. [OPTIONAL] Mount the partitions from the [partition setup](./Setup:-Partitions). If they not exists, `/smartserver` and `/smartserver/data` are created as normal folders.
 9. To start the deployment, run
 
 ```bash

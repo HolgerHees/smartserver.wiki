@@ -10,7 +10,7 @@ The role `wireguard_mobile` is looping of all configured user from variable `vau
 
 Other important variables are `vault_wireguard_mobile_internal_port` and `vault_wireguard_mobile_public_port` in [vault.yml](https://github.com/HolgerHees/smartserver/blob/master/config/demo/vault/vault.yml) and `public_server_domain` in [env.yml](https://github.com/HolgerHees/smartserver/blob/master/config/demo/env.yml) 
 
-After the deployment is done, the client configurations for each user can be found in `/dataDisk/etc/wireguard_mobile/clients/`. Just install the [android app](https://play.google.com/store/apps/details?id=com.wireguard.android&hl=de) on your phone and import the configuration.
+After the deployment is done, the client configurations for each user can be found in `/smartserver/etc/wireguard_mobile/clients/`. Just install the [android app](https://play.google.com/store/apps/details?id=com.wireguard.android&hl=de) on your phone and import the configuration.
 
 ### OpenVPN (deprecated)
 
